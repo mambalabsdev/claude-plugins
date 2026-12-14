@@ -1,27 +1,27 @@
 # Mamba Labs GTM Hiring Signal Scraper
 
-MCP server for GTM Hiring Signal Scraper. Detects GTM hiring activity from company career pages via Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.
+Detects GTM hiring activity (SDR, AE, RevOps, and sales leadership roles) from company career pages. Clay-ready output.
 
 ## What it does
 
-This plugin connects Claude to the hosted Mamba Labs MCP connector at https://mcp.mambabuilt.com/gtm-hiring-signal-scraper/mcp. Nothing runs on your computer.
+This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to one tool: the Mamba Labs GTM Hiring Signal Scraper Actor (https://apify.com/mambalabs/gtm-hiring-signal-scraper). Nothing runs on your computer.
 
 ## Setup
 
 1. Install the plugin.
-2. When Claude connects, sign in at mcp.mambabuilt.com and paste your Apify API token (https://console.apify.com/account/integrations). A free Apify account works.
-3. Ask Claude to use the tools.
+2. When Claude connects, your browser opens apify.com. Sign in to your Apify account and approve access. A free Apify account works.
+3. Ask Claude to check a company's GTM hiring signals.
 
 ## Data it sends
 
-Data handling: each tool runs a Mamba Labs Actor on Apify in your own Apify account. You sign in once through OAuth at mcp.mambabuilt.com by pasting your Apify API token (a free Apify account works). The connector sends your tool inputs (for example a company domain or a search term) to mcp.mambabuilt.com, which starts the run on Apify with your token and returns the results. It reads public web data only and writes nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price; the connector itself is free. Privacy policy: https://mambabuilt.com/privacy
+Sign in happens on apify.com through Apify's own OAuth; this plugin never asks for or handles an API key. Tool inputs (for example a company domain) go to Apify, which runs the Actor in your Apify account and returns the results. The Actor reads public career pages only and writes nothing to your other accounts. Runs bill to your Apify account at the Actor's listed price. Privacy policy: https://mambabuilt.com/privacy
 
 ## Links
 
-- Docs: https://mambabuilt.com/servers/gtm-hiring-signal-scraper
+- Actor: https://apify.com/mambalabs/gtm-hiring-signal-scraper
+- Apify MCP server docs: https://docs.apify.com/platform/integrations/mcp
 - Support: https://mambabuilt.com/contact
 - Privacy: https://mambabuilt.com/privacy
-- Terms: https://mambabuilt.com/terms
 - Source of this bundle: https://github.com/mambalabsdev/claude-plugins/tree/main/plugins/servers/gtm-hiring-signal-scraper
 
 ## License

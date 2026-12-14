@@ -2,13 +2,13 @@
   "name": "mamba-labs-gtm-hiring-signal-scraper",
   "displayName": "Mamba Labs GTM Hiring Signal Scraper",
   "version": "1.0.0",
-  "description": "MCP server for GTM Hiring Signal Scraper. Detects GTM hiring activity from company career pages via Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "description": "Detects GTM hiring activity from company career pages. Runs the Mamba Labs GTM Hiring Signal Scraper Actor through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
     "url": "https://mambabuilt.com"
   },
-  "homepage": "https://mambabuilt.com/servers/gtm-hiring-signal-scraper",
+  "homepage": "https://apify.com/mambalabs/gtm-hiring-signal-scraper",
   "repository": "https://github.com/mambalabsdev/claude-plugins",
   "license": "MIT",
   "keywords": [
@@ -20,9 +20,9 @@
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
-    "mamba-labs-gtm-hiring-signal-scraper": {
+    "apify-gtm-hiring-signal-scraper": {
       "type": "http",
-      "url": "https://mcp.mambabuilt.com/gtm-hiring-signal-scraper/mcp"
+      "url": "https://mcp.apify.com/?tools=mambalabs/gtm-hiring-signal-scraper"
     }
   }
 }
