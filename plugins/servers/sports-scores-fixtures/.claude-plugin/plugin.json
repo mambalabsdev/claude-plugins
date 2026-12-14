@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-sports-scores-fixtures",
+  "displayName": "Mamba Labs Sports Scores and Fixtures",
+  "version": "1.0.0",
+  "description": "MCP server for Sports Scores and Fixtures. Scores, live status, and fixtures by date for NBA, NFL, NHL, MLB, soccer, and UFC. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/sports-scores-fixtures",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "sports-scores-fixtures"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-sports-scores-fixtures": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/sports-scores-fixtures/mcp"
+    }
+  }
+}

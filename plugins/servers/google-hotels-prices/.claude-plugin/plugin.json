@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-google-hotels-prices",
+  "displayName": "Mamba Labs Google Hotels Prices",
+  "version": "1.0.0",
+  "description": "MCP server for Google Hotels Prices: hotel prices by destination and dates from Google Hotels. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-hotels-prices",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "google-hotels-prices"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-google-hotels-prices": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/google-hotels-prices/mcp"
+    }
+  }
+}

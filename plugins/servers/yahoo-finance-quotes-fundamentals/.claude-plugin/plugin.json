@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-yahoo-finance-quotes-fundamentals",
+  "displayName": "Mamba Labs Yahoo Finance Quotes Fundamentals",
+  "version": "1.0.0",
+  "description": "MCP server for Yahoo Finance Quotes and Fundamentals. Stock quotes, valuation ratios, financial statements, price history, and dividends per ticker. No Yahoo login or key. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/yahoo-finance-quotes-fundamentals",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "yahoo-finance-quotes-fundamentals"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-yahoo-finance-quotes-fundamentals": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/yahoo-finance-quotes-fundamentals/mcp"
+    }
+  }
+}

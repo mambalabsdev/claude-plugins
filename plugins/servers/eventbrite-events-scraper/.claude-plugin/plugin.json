@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-eventbrite-events-scraper",
+  "displayName": "Mamba Labs Eventbrite Events Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for Eventbrite Events Scraper. Eventbrite events, organizers, and ticket prices by location, keyword, or URL. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/eventbrite-events-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "eventbrite-events-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-eventbrite-events-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/eventbrite-events-scraper/mcp"
+    }
+  }
+}

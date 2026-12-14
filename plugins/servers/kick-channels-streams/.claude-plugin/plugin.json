@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-kick-channels-streams",
+  "displayName": "Mamba Labs Kick Channels Streams",
+  "version": "1.0.0",
+  "description": "MCP server for Kick Channels, Streams, and Clips: Kick.com channels, live streams, past broadcasts, and clips. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/kick-channels-streams",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "kick-channels-streams"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-kick-channels-streams": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/kick-channels-streams/mcp"
+    }
+  }
+}

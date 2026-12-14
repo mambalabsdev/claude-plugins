@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-business-pdf-field-extractor",
+  "displayName": "Mamba Labs Business Pdf Field Extractor",
+  "version": "1.0.0",
+  "description": "MCP server for Business PDF Field Extractor. Invoice, purchase order, and contract fields from PDFs, with line items and OCR for scans. No AI. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/business-pdf-field-extractor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "business-pdf-field-extractor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-business-pdf-field-extractor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/business-pdf-field-extractor/mcp"
+    }
+  }
+}

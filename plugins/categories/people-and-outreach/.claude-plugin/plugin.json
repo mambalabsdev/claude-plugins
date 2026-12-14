@@ -1,0 +1,28 @@
+{
+  "name": "mamba-labs-people-and-outreach",
+  "displayName": "Mamba Labs People and Outreach",
+  "version": "1.0.0",
+  "description": "Find and qualify the people at an account, find and verify their email or phone, score fit, and push leads to a sequencer. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mcp.mambabuilt.com/docs/people-and-outreach",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm",
+    "people-and-outreach"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-people-and-outreach": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/c/people-and-outreach/mcp"
+    }
+  }
+}

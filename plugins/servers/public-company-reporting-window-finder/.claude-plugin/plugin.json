@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-public-company-reporting-window-finder",
+  "displayName": "Mamba Labs Reporting Window Finder",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Reporting Window Finder actor on Apify. A domain, ticker, ISIN, LEI or CIK in, and out comes fiscal year end, reporting cadence, the next reporting date, days to event and the open and close of an outreach window. Five tools, Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/public-company-reporting-window-finder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "public-company-reporting-window-finder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-public-company-reporting-window-finder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/public-company-reporting-window-finder/mcp"
+    }
+  }
+}

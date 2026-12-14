@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-linkedin-post-engager-capture",
+  "displayName": "Mamba Labs LinkedIn Post Tracker and Comment Capture",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs LinkedIn Post Tracker actor on Apify. Profiles and company pages in, the posts a search engine has indexed for them out: permalink, author, excerpt, publish date. No request to LinkedIn. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/linkedin-post-engager-capture",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "linkedin-post-engager-capture"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-linkedin-post-engager-capture": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/linkedin-post-engager-capture/mcp"
+    }
+  }
+}

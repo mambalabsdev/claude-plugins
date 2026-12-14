@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-job-board-keyword-signal-scanner",
+  "displayName": "Mamba Labs Job Board Keyword Signal Scanner",
+  "version": "1.0.0",
+  "description": "MCP server for Job Board Keyword Signal Scanner. Scans Greenhouse, Lever, Ashby, Workday, and Rippling for roles in any category via Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/job-board-keyword-signal-scanner",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "job-board-keyword-signal-scanner"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-job-board-keyword-signal-scanner": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/job-board-keyword-signal-scanner/mcp"
+    }
+  }
+}

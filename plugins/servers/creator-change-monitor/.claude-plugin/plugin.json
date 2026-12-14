@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-creator-change-monitor",
+  "displayName": "Mamba Labs Influencer Change Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Influencer Change Monitor actor on Apify. A named list of creator handles in, one row per change since the previous run out. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/creator-change-monitor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "creator-change-monitor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-creator-change-monitor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/creator-change-monitor/mcp"
+    }
+  }
+}

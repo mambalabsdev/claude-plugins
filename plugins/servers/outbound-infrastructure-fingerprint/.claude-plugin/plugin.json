@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-outbound-infrastructure-fingerprint",
+  "displayName": "Mamba Labs Outbound Infrastructure Fingerprint",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Outbound Infrastructure Fingerprint actor on Apify. Give it a company domain and it returns whether that company runs cold email outbound, on what stack, and the lookalike sending domains behind it. Clay-ready JSON. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/outbound-infrastructure-fingerprint",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "outbound-infrastructure-fingerprint"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-outbound-infrastructure-fingerprint": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/outbound-infrastructure-fingerprint/mcp"
+    }
+  }
+}

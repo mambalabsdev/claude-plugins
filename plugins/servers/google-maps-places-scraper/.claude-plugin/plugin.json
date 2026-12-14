@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-google-maps-places-scraper",
+  "displayName": "Mamba Labs Google Maps Places Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for Google Maps Places Scraper: search Google Maps and get one row per place. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-maps-places-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "google-maps-places-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-google-maps-places-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/google-maps-places-scraper/mcp"
+    }
+  }
+}

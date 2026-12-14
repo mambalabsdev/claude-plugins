@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-ai-list-extractor-any-website",
+  "displayName": "Mamba Labs AI List Extractor Any Website",
+  "version": "1.0.0",
+  "description": "MCP server for AI List Extractor for Any Website. Extract item lists from public web pages on your own LLM key. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/ai-list-extractor-any-website",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "ai-list-extractor-any-website"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-ai-list-extractor-any-website": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/ai-list-extractor-any-website/mcp"
+    }
+  }
+}

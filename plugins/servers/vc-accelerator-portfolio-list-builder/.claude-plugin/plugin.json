@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-vc-accelerator-portfolio-list-builder",
+  "displayName": "Mamba Labs Vc Accelerator Portfolio List Builder",
+  "version": "1.0.0",
+  "description": "MCP server for VC and Accelerator Portfolio List Builder. Portfolio companies of Y Combinator, a16z, Sequoia, Accel, and any portfolio page, with domain, website, and stage. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/vc-accelerator-portfolio-list-builder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "vc-accelerator-portfolio-list-builder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-vc-accelerator-portfolio-list-builder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/vc-accelerator-portfolio-list-builder/mcp"
+    }
+  }
+}

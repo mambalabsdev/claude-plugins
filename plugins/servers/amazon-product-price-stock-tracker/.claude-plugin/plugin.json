@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-amazon-product-price-stock-tracker",
+  "displayName": "Mamba Labs Amazon Product Price Stock Tracker",
+  "version": "1.0.0",
+  "description": "MCP server for Amazon Product, Price, and Stock Tracker. Amazon price, stock, seller, and rating by ASIN or URL on 9 marketplaces, with change rows between runs. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/amazon-product-price-stock-tracker",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "amazon-product-price-stock-tracker"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-amazon-product-price-stock-tracker": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/amazon-product-price-stock-tracker/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-telegram-channel-messages",
+  "displayName": "Mamba Labs Telegram Channel Messages",
+  "version": "1.0.0",
+  "description": "MCP server for Telegram Channel Messages: posts from public Telegram channels with views and reactions. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/telegram-channel-messages",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "telegram-channel-messages"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-telegram-channel-messages": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/telegram-channel-messages/mcp"
+    }
+  }
+}

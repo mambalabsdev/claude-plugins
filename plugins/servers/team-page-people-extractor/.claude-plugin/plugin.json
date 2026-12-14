@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-team-page-people-extractor",
+  "displayName": "Mamba Labs Team Page People Extractor",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Team Page People Extractor actor on Apify. Returns the people a company publishes on its own team, leadership or about page, with names, titles and the source page. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/team-page-people-extractor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "team-page-people-extractor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-team-page-people-extractor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/team-page-people-extractor/mcp"
+    }
+  }
+}

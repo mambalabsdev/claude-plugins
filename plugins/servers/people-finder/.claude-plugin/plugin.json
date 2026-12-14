@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-people-finder",
+  "displayName": "Mamba Labs People Finder & Email Verifier",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs People Finder & Email Verifier actor on Apify. Finds people at a company by role, seniority and department, and returns structured contact records with optional verified business email. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/people-finder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "people-finder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-people-finder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/people-finder/mcp"
+    }
+  }
+}

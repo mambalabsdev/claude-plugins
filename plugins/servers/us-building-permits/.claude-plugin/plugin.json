@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-us-building-permits",
+  "displayName": "Mamba Labs Us Building Permits",
+  "version": "1.0.0",
+  "description": "MCP server for US Building Permits: city permits with contractor, value, and address. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/us-building-permits",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "us-building-permits"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-us-building-permits": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/us-building-permits/mcp"
+    }
+  }
+}

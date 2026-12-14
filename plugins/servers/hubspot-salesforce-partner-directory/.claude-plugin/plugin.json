@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-hubspot-salesforce-partner-directory",
+  "displayName": "Mamba Labs Hubspot Salesforce Partner Directory",
+  "version": "1.0.0",
+  "description": "MCP server: HubSpot Solutions Partner and Salesforce AppExchange consultant directory search with tier, rating, website, and countries. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/hubspot-salesforce-partner-directory",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "hubspot-salesforce-partner-directory"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-hubspot-salesforce-partner-directory": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/hubspot-salesforce-partner-directory/mcp"
+    }
+  }
+}

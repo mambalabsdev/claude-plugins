@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-stepstone-jobs",
+  "displayName": "Mamba Labs Stepstone Jobs",
+  "version": "1.0.0",
+  "description": "MCP server for StepStone Jobs: job listings from StepStone in Germany, Austria, Belgium, and the Netherlands. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/stepstone-jobs",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "stepstone-jobs"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-stepstone-jobs": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/stepstone-jobs/mcp"
+    }
+  }
+}

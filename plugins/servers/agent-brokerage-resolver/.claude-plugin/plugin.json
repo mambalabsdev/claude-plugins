@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-agent-brokerage-resolver",
+  "displayName": "Mamba Labs Agent Brokerage Resolver",
+  "version": "1.0.0",
+  "description": "MCP server for Agent to Brokerage Resolver. Look up a licensed US real estate agent on the official state register and get the brokerage of record, its active agent count and size band, and license status. 19 states; firm and zip rosters. No emails or pho Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/agent-brokerage-resolver",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "agent-brokerage-resolver"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-agent-brokerage-resolver": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/agent-brokerage-resolver/mcp"
+    }
+  }
+}

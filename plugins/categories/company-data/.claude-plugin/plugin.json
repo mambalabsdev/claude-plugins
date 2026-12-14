@@ -1,0 +1,28 @@
+{
+  "name": "mamba-labs-company-data",
+  "displayName": "Mamba Labs Company Data",
+  "version": "1.0.0",
+  "description": "Turn a company name or domain into firmographics, identity, registry records, filings, social presence, and domain facts. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mcp.mambabuilt.com/docs/company-data",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm",
+    "company-data"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-company-data": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/c/company-data/mcp"
+    }
+  }
+}

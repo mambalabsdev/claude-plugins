@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-company-headcount-estimator",
+  "displayName": "Mamba Labs Company Headcount Estimator",
+  "version": "1.0.0",
+  "description": "MCP server for Company Headcount Estimator. Employee count band for any company domain from the LinkedIn company size in Google results, Wikidata, and the company site, with the source and a confidence score. Never opens linkedin.com. Runs on Apify. Clay- Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/company-headcount-estimator",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "company-headcount-estimator"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-company-headcount-estimator": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/company-headcount-estimator/mcp"
+    }
+  }
+}

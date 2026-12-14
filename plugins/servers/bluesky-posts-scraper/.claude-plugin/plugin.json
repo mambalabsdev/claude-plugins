@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-bluesky-posts-scraper",
+  "displayName": "Mamba Labs Bluesky Posts Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for Bluesky Posts Scraper. Bluesky posts by keyword or account, and replies by post, with exact counts. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/bluesky-posts-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "bluesky-posts-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-bluesky-posts-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/bluesky-posts-scraper/mcp"
+    }
+  }
+}

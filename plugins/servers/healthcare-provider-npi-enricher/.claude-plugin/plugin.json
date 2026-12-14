@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-healthcare-provider-npi-enricher",
+  "displayName": "Mamba Labs Healthcare Provider Npi Enricher",
+  "version": "1.0.0",
+  "description": "MCP server for Healthcare Provider NPI Enricher. Turn NPIs or provider names into NPI Registry records with taxonomy and practice address. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/healthcare-provider-npi-enricher",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "healthcare-provider-npi-enricher"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-healthcare-provider-npi-enricher": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/healthcare-provider-npi-enricher/mcp"
+    }
+  }
+}

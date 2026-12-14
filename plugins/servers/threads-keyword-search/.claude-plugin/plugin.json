@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-threads-keyword-search",
+  "displayName": "Mamba Labs Threads Keyword Search",
+  "version": "1.0.0",
+  "description": "MCP server for Threads Keyword Search. Threads posts that contain your keywords, with author, date, likes, replies, and link, deduped across keywords. No login or key. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/threads-keyword-search",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "threads-keyword-search"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-threads-keyword-search": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/threads-keyword-search/mcp"
+    }
+  }
+}

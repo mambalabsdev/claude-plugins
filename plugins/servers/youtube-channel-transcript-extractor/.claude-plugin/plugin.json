@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-youtube-channel-transcript-extractor",
+  "displayName": "Mamba Labs YouTube Channel Stats Extractor",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs YouTube Channel Stats Extractor actor on Apify. Resolve a company domain or YouTube handle to the channel with subscriber count and channel metadata. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/youtube-channel-transcript-extractor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "youtube-channel-transcript-extractor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-youtube-channel-transcript-extractor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/youtube-channel-transcript-extractor/mcp"
+    }
+  }
+}

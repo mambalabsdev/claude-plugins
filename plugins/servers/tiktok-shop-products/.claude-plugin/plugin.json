@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-tiktok-shop-products",
+  "displayName": "Mamba Labs Tiktok Shop Products",
+  "version": "1.0.0",
+  "description": "MCP server for TikTok Shop Products: TikTok Shop US products by keyword or category with price and units sold. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/tiktok-shop-products",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "tiktok-shop-products"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-tiktok-shop-products": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/tiktok-shop-products/mcp"
+    }
+  }
+}

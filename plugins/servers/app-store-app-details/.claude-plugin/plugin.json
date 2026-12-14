@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-app-store-app-details",
+  "displayName": "Mamba Labs App Store App Details",
+  "version": "1.0.0",
+  "description": "MCP server for App Store App Details: ratings, price, version, and developer links for iOS apps. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/app-store-app-details",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "app-store-app-details"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-app-store-app-details": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/app-store-app-details/mcp"
+    }
+  }
+}

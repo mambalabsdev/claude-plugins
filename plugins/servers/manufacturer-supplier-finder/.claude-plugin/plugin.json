@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-manufacturer-supplier-finder",
+  "displayName": "Mamba Labs Manufacturer Supplier Finder",
+  "version": "1.0.0",
+  "description": "MCP server for Manufacturer and Supplier Finder. Find manufacturers, wholesalers, and distributors for any product in 20 countries, each checked on its own website, with quoted evidence, domain, and a confidence score. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/manufacturer-supplier-finder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "manufacturer-supplier-finder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-manufacturer-supplier-finder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/manufacturer-supplier-finder/mcp"
+    }
+  }
+}

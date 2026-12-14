@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-streaming-subscription-prices-by-country",
+  "displayName": "Mamba Labs Streaming Subscription Prices By Country",
+  "version": "1.0.0",
+  "description": "MCP server for Streaming Subscription Prices by Country: Spotify and Netflix plan prices per country. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/streaming-subscription-prices-by-country",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "streaming-subscription-prices-by-country"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-streaming-subscription-prices-by-country": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/streaming-subscription-prices-by-country/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-website-phrase-business-model-classifier",
+  "displayName": "Mamba Labs Website Phrase Business Model Classifier",
+  "version": "1.0.0",
+  "description": "MCP server for Website Phrase and Business Model Classifier. Classify company websites as B2B or B2C, SaaS, online store, agency, manufacturer, wholesaler, distributor, or marketplace, and match your own phrases, with quoted evidence from each site. Runs Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/website-phrase-business-model-classifier",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "website-phrase-business-model-classifier"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-website-phrase-business-model-classifier": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/website-phrase-business-model-classifier/mcp"
+    }
+  }
+}

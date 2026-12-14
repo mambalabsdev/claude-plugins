@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-gtm-signals-aggregator",
+  "displayName": "Mamba Labs GTM Signals Aggregator",
+  "version": "1.0.0",
+  "description": "MCP server for GTM Signals Aggregator. Combines hiring and tech stack detection into one composite GTM score via Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/gtm-signals-aggregator",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm-signals-aggregator"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-gtm-signals-aggregator": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/gtm-signals-aggregator/mcp"
+    }
+  }
+}

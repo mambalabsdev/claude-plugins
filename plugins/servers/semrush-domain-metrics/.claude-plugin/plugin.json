@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-semrush-domain-metrics",
+  "displayName": "Mamba Labs Semrush Domain Metrics",
+  "version": "1.0.0",
+  "description": "MCP server for Semrush Domain Metrics: public traffic and authority metrics per domain. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/semrush-domain-metrics",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "semrush-domain-metrics"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-semrush-domain-metrics": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/semrush-domain-metrics/mcp"
+    }
+  }
+}

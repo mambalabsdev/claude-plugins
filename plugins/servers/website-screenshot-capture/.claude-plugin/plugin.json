@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-website-screenshot-capture",
+  "displayName": "Mamba Labs Website Screenshot Capture",
+  "version": "1.0.0",
+  "description": "MCP server for Website Screenshot Capture. Screenshot a list of URLs as PNG or JPEG, full page or window, with the final URL, status, and title per page. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/website-screenshot-capture",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "website-screenshot-capture"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-website-screenshot-capture": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/website-screenshot-capture/mcp"
+    }
+  }
+}

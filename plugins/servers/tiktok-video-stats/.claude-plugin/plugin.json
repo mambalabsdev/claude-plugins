@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-tiktok-video-stats",
+  "displayName": "Mamba Labs Tiktok Video Stats",
+  "version": "1.0.0",
+  "description": "MCP server for TikTok Video Stats. Plays, likes, comments, shares, and saves for TikTok posts by URL. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/tiktok-video-stats",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "tiktok-video-stats"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-tiktok-video-stats": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/tiktok-video-stats/mcp"
+    }
+  }
+}

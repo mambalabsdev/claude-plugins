@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-form-5500-benefit-plans",
+  "displayName": "Mamba Labs Form 5500 Benefit Plans",
+  "version": "1.0.0",
+  "description": "MCP server for Form 5500 Employee Benefit Plans. DOL 401(k) and health plan filings by employer, EIN, or state, with insurers, brokers, and service providers. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/form-5500-benefit-plans",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "form-5500-benefit-plans"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-form-5500-benefit-plans": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/form-5500-benefit-plans/mcp"
+    }
+  }
+}

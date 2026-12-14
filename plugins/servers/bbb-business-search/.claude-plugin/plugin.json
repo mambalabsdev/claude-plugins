@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-bbb-business-search",
+  "displayName": "Mamba Labs Bbb Business Search",
+  "version": "1.0.0",
+  "description": "MCP server for BBB Business Search: BBB business listings with ratings, accreditation, and phones. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/bbb-business-search",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "bbb-business-search"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-bbb-business-search": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/bbb-business-search/mcp"
+    }
+  }
+}

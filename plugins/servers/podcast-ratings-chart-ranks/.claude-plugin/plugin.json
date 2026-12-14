@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-podcast-ratings-chart-ranks",
+  "displayName": "Mamba Labs Podcast Ratings Chart Ranks",
+  "version": "1.0.0",
+  "description": "MCP server for Podcast Ratings and Chart Ranks: Apple Podcasts ratings, rating counts, episode cadence, and chart ranks per show. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/podcast-ratings-chart-ranks",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "podcast-ratings-chart-ranks"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-podcast-ratings-chart-ranks": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/podcast-ratings-chart-ranks/mcp"
+    }
+  }
+}

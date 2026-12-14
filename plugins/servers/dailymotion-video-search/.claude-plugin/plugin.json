@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-dailymotion-video-search",
+  "displayName": "Mamba Labs Dailymotion Video Search",
+  "version": "1.0.0",
+  "description": "MCP server for Dailymotion Video Search. Videos by keyword, channel, or URL from the public Data API. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/dailymotion-video-search",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "dailymotion-video-search"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-dailymotion-video-search": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/dailymotion-video-search/mcp"
+    }
+  }
+}

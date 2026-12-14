@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-wikidata-company-facts",
+  "displayName": "Mamba Labs Wikidata Company Facts",
+  "version": "1.0.0",
+  "description": "MCP server for Wikidata Company Facts: company facts by name, domain, or Wikidata ID. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/wikidata-company-facts",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "wikidata-company-facts"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-wikidata-company-facts": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/wikidata-company-facts/mcp"
+    }
+  }
+}

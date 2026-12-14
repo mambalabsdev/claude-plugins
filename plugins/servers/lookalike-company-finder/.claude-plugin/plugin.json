@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-lookalike-company-finder",
+  "displayName": "Mamba Labs Lookalike Company Finder",
+  "version": "1.0.0",
+  "description": "MCP server for Lookalike Company Finder. Find companies similar to your best customers or a competitor, ranked by a 0 to 100 similarity score with the evidence behind it. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/lookalike-company-finder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "lookalike-company-finder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-lookalike-company-finder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/lookalike-company-finder/mcp"
+    }
+  }
+}

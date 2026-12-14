@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-api-change-monitor",
+  "displayName": "Mamba Labs API Change Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for API Change Monitor. Watch the APIs you depend on and get only what changed since the last run: changelog entries tagged as deprecations or breaking changes, status incidents, OpenAPI diffs, and Sunset headers. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/api-change-monitor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "api-change-monitor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-api-change-monitor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/api-change-monitor/mcp"
+    }
+  }
+}

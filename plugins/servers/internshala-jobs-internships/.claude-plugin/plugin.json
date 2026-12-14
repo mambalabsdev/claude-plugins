@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-internshala-jobs-internships",
+  "displayName": "Mamba Labs Internshala Jobs Internships",
+  "version": "1.0.0",
+  "description": "MCP server for Internshala Jobs and Internships. India jobs and internships by category and city from public listing pages. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/internshala-jobs-internships",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "internshala-jobs-internships"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-internshala-jobs-internships": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/internshala-jobs-internships/mcp"
+    }
+  }
+}

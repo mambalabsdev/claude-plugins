@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-local-rank-map-pack-tracker",
+  "displayName": "Mamba Labs Local Rank Map Pack Tracker",
+  "version": "1.0.0",
+  "description": "MCP server for Local Rank and Map Pack Tracker. Google organic position, map pack position, and local finder position of a business for each keyword and location, searched from the location itself, with ratings, competitors, and rank change. Runs on Apify Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/local-rank-map-pack-tracker",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "local-rank-map-pack-tracker"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-local-rank-map-pack-tracker": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/local-rank-map-pack-tracker/mcp"
+    }
+  }
+}

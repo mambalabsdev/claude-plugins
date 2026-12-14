@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-sec-edgar-filings-search",
+  "displayName": "Mamba Labs Sec Edgar Filings Search",
+  "version": "1.0.0",
+  "description": "MCP server for SEC EDGAR Filings Search: SEC filings by company, form, date, and full text. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/sec-edgar-filings-search",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "sec-edgar-filings-search"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-sec-edgar-filings-search": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/sec-edgar-filings-search/mcp"
+    }
+  }
+}

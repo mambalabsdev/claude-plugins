@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-likee-creators-videos",
+  "displayName": "Mamba Labs Likee Creators Videos",
+  "version": "1.0.0",
+  "description": "MCP server for Likee Creator Profiles and Videos: Likee creators, their public videos, and popular creators by country. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/likee-creators-videos",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "likee-creators-videos"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-likee-creators-videos": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/likee-creators-videos/mcp"
+    }
+  }
+}

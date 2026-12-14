@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-site-crawler-links-tables",
+  "displayName": "Mamba Labs Site Crawler Links Tables",
+  "version": "1.0.0",
+  "description": "MCP server for Site Crawler for Links and Tables. Crawl a site and get links, download links, HTML tables as rows, and lists. No code, no AI. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/site-crawler-links-tables",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "site-crawler-links-tables"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-site-crawler-links-tables": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/site-crawler-links-tables/mcp"
+    }
+  }
+}

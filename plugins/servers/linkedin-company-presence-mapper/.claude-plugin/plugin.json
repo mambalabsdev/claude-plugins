@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-linkedin-company-presence-mapper",
+  "displayName": "Mamba Labs Linkedin Company Presence Mapper",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs LinkedIn Company Page Mapper actor on Apify. Free. Resolve a company domain to its verified LinkedIn page, with name and tagline, and a follower count on some companies. No firmographics. No request to LinkedIn. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/linkedin-company-presence-mapper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "linkedin-company-presence-mapper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-linkedin-company-presence-mapper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/linkedin-company-presence-mapper/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-wcag-accessibility-audit",
+  "displayName": "Mamba Labs Wcag Accessibility Audit",
+  "version": "1.0.0",
+  "description": "MCP server for WCAG Accessibility Audit. Audit any website with axe-core in a real browser and get one row per domain: WCAG 2.0, 2.1, and 2.2 issues found by automated checks by severity, top failing rules, sample elements, a score, European Accessibility Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/wcag-accessibility-audit",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "wcag-accessibility-audit"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-wcag-accessibility-audit": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/wcag-accessibility-audit/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-us-warn-layoff-notices",
+  "displayName": "Mamba Labs Us Warn Layoff Notices",
+  "version": "1.0.0",
+  "description": "MCP server for US WARN Layoff Notices: state WARN layoff and closure notices as rows. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/us-warn-layoff-notices",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "us-warn-layoff-notices"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-us-warn-layoff-notices": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/us-warn-layoff-notices/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-meta-brand-presence-mapper",
+  "displayName": "Mamba Labs Instagram Facebook Brand Presence Mapper",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Instagram Facebook Brand Presence Mapper actor on Apify. Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/meta-brand-presence-mapper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "meta-brand-presence-mapper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-meta-brand-presence-mapper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/meta-brand-presence-mapper/mcp"
+    }
+  }
+}

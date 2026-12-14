@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-europages-suppliers",
+  "displayName": "Mamba Labs Europages Suppliers",
+  "version": "1.0.0",
+  "description": "MCP server for Europages Suppliers: B2B suppliers by product keyword and country from Europages. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/europages-suppliers",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "europages-suppliers"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-europages-suppliers": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/europages-suppliers/mcp"
+    }
+  }
+}

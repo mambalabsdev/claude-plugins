@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-ticketmaster-event-prices",
+  "displayName": "Mamba Labs Ticketmaster Event Prices",
+  "version": "1.0.0",
+  "description": "MCP server for Ticketmaster Event Prices. Ticketmaster events with price ranges on your own Discovery API key. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/ticketmaster-event-prices",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "ticketmaster-event-prices"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-ticketmaster-event-prices": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/ticketmaster-event-prices/mcp"
+    }
+  }
+}

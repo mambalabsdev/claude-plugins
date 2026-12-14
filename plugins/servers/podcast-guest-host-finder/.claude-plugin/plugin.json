@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-podcast-guest-host-finder",
+  "displayName": "Mamba Labs Podcast Guest Host Finder",
+  "version": "1.0.0",
+  "description": "MCP server for Podcast Guest and Host Finder. Find podcasts on a topic with the host, the owner email from the public RSS feed, cadence, recent guests, and the contact and be a guest pages. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/podcast-guest-host-finder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "podcast-guest-host-finder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-podcast-guest-host-finder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/podcast-guest-host-finder/mcp"
+    }
+  }
+}

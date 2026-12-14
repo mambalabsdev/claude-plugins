@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-pagespeed-insights-bulk-audit",
+  "displayName": "Mamba Labs Pagespeed Insights Bulk Audit",
+  "version": "1.0.0",
+  "description": "MCP server for PageSpeed Insights Bulk Audit. Bulk Lighthouse scores and Core Web Vitals on your own Google API key. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/pagespeed-insights-bulk-audit",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "pagespeed-insights-bulk-audit"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-pagespeed-insights-bulk-audit": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/pagespeed-insights-bulk-audit/mcp"
+    }
+  }
+}

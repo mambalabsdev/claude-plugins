@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-company-firmographic-enricher",
+  "displayName": "Mamba Labs Company Firmographic Enricher (B2)",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Company Firmographic Enricher actor on Apify. Turn a company domain into structured firmographics: employee band, industry, HQ, founded year, revenue estimate, logo and description, with provenance. Clay-ready. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/company-firmographic-enricher",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "company-firmographic-enricher"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-company-firmographic-enricher": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/company-firmographic-enricher/mcp"
+    }
+  }
+}

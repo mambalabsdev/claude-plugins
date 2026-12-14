@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-sequencer-event-poller",
+  "displayName": "Mamba Labs Sequencer Event Poller",
+  "version": "1.0.0",
+  "description": "MCP server for Sequencer Event Poller. Replies, bounces, unsubscribes, meetings, and LinkedIn replies from your own Instantly, Smartlead, HeyReach, and lemlist accounts, one row per event. Read only. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/sequencer-event-poller",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "sequencer-event-poller"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-sequencer-event-poller": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/sequencer-event-poller/mcp"
+    }
+  }
+}

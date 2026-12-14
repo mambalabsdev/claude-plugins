@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-media-url-transcriber",
+  "displayName": "Mamba Labs Media URL Transcriber",
+  "version": "1.0.0",
+  "description": "MCP server for Media URL Transcriber. Transcribe direct audio and video file links on your own speech to text key. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/media-url-transcriber",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "media-url-transcriber"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-media-url-transcriber": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/media-url-transcriber/mcp"
+    }
+  }
+}

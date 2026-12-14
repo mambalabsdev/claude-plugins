@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-brazil-cnpj-company-data",
+  "displayName": "Mamba Labs Brazil Cnpj Company Data",
+  "version": "1.0.0",
+  "description": "MCP server for Brazil CNPJ Company Data: Brazilian company and partner data from the Receita Federal open data. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/brazil-cnpj-company-data",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "brazil-cnpj-company-data"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-brazil-cnpj-company-data": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/brazil-cnpj-company-data/mcp"
+    }
+  }
+}

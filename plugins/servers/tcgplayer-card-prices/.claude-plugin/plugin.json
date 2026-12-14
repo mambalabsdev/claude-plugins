@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-tcgplayer-card-prices",
+  "displayName": "Mamba Labs Tcgplayer Card Prices",
+  "version": "1.0.0",
+  "description": "MCP server for TCGplayer Card Prices: market prices for Pokemon, Magic, Yu-Gi-Oh!, and more. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/tcgplayer-card-prices",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "tcgplayer-card-prices"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-tcgplayer-card-prices": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/tcgplayer-card-prices/mcp"
+    }
+  }
+}

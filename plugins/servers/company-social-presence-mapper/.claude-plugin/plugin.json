@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-company-social-presence-mapper",
+  "displayName": "Mamba Labs Company Social Presence Mapper (B4)",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Company Social Presence Mapper actor on Apify. Map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts, returned as flat Clay-ready JSON. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/company-social-presence-mapper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "company-social-presence-mapper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-company-social-presence-mapper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/company-social-presence-mapper/mcp"
+    }
+  }
+}

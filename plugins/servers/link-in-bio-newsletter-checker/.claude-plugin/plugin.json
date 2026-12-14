@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-link-in-bio-newsletter-checker",
+  "displayName": "Mamba Labs Link in Bio Scraper and Newsletter Detector",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Link in Bio Scraper and Newsletter Detector actor on Apify. Creator handles or link in bio URLs in, a newsletter verdict and contact details out. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/link-in-bio-newsletter-checker",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "link-in-bio-newsletter-checker"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-link-in-bio-newsletter-checker": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/link-in-bio-newsletter-checker/mcp"
+    }
+  }
+}

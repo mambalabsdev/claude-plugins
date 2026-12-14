@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-ai-tooling-detector",
+  "displayName": "Mamba Labs AI Tooling Detector",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs AI Tooling Detector actor on Apify. Give it a company domain and it returns whether the company only talks about AI, actually deploys AI tooling on its site, or charges for AI, with the evidence, as Clay-ready JSON. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/ai-tooling-detector",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "ai-tooling-detector"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-ai-tooling-detector": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/ai-tooling-detector/mcp"
+    }
+  }
+}

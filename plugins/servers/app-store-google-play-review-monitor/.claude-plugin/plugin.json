@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-app-store-google-play-review-monitor",
+  "displayName": "Mamba Labs App Store Google Play Review Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for App Store and Google Play Review Monitor. App Store and Google Play reviews by country store, newest first, only new ones on a schedule, plus a rating trend row per app. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/app-store-google-play-review-monitor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "app-store-google-play-review-monitor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-app-store-google-play-review-monitor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/app-store-google-play-review-monitor/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-luma-events-scraper",
+  "displayName": "Mamba Labs Luma Events Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for Luma Events Scraper. Upcoming public lu.ma events by city, category, or organizer calendar. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/luma-events-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "luma-events-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-luma-events-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/luma-events-scraper/mcp"
+    }
+  }
+}

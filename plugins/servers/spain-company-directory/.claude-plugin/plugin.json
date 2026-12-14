@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-spain-company-directory",
+  "displayName": "Mamba Labs Spain Company Directory",
+  "version": "1.0.0",
+  "description": "MCP server for Spain Company Directory on Apify: Spanish company data by name, CIF, sector, and status. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/spain-company-directory",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "spain-company-directory"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-spain-company-directory": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/spain-company-directory/mcp"
+    }
+  }
+}

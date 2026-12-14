@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-public-award-monitor",
+  "displayName": "Mamba Labs Government Contract Award Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Government Contract Award Monitor actor on Apify. Pick a public award register and a time window, get back the companies that won public work in it. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/public-award-monitor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "public-award-monitor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-public-award-monitor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/public-award-monitor/mcp"
+    }
+  }
+}

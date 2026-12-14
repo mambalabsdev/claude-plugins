@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-news-media-mention-monitor",
+  "displayName": "Mamba Labs News Media Mention Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for News and Media Mention Monitor. Watch Google News for companies, brands, people, or topics: one row per article with outlet, date, sentiment, and the publisher URL, only new articles per run. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/news-media-mention-monitor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "news-media-mention-monitor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-news-media-mention-monitor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/news-media-mention-monitor/mcp"
+    }
+  }
+}

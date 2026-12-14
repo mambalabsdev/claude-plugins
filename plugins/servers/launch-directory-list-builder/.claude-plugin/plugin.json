@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-launch-directory-list-builder",
+  "displayName": "Mamba Labs Launch Directory List Builder",
+  "version": "1.0.0",
+  "description": "MCP server for Launch Directory List Builder. Ranked, live checked list of startup directories, launch sites, newsletters, and communities to submit a product to. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/launch-directory-list-builder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "launch-directory-list-builder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-launch-directory-list-builder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/launch-directory-list-builder/mcp"
+    }
+  }
+}

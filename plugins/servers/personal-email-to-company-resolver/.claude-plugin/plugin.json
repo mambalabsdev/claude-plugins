@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-personal-email-to-company-resolver",
+  "displayName": "Mamba Labs Personal Email to Company Resolver",
+  "version": "1.0.0",
+  "description": "MCP server for Personal Email to Company Resolver. Find the likely employer behind a Gmail, Outlook, or other free mail signup, with a confidence and the public evidence, from Gravatar, signed GitHub commits, and LinkedIn results. Runs on Apify. Clay-read Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/personal-email-to-company-resolver",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "personal-email-to-company-resolver"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-personal-email-to-company-resolver": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/personal-email-to-company-resolver/mcp"
+    }
+  }
+}

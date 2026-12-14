@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-property-owner-records",
+  "displayName": "Mamba Labs Property Owner Records",
+  "version": "1.0.0",
+  "description": "MCP server for Property Owner Records. Owners of record, mailing address, and values from public county tax rolls in 6 US states. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/property-owner-records",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "property-owner-records"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-property-owner-records": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/property-owner-records/mcp"
+    }
+  }
+}

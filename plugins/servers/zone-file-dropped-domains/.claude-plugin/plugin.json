@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-zone-file-dropped-domains",
+  "displayName": "Mamba Labs Zone File Dropped Domains",
+  "version": "1.0.0",
+  "description": "MCP server for Dropped Domains from ICANN Zone Files. Daily dropped and new domains from CZDS zone snapshots on your own ICANN account. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/zone-file-dropped-domains",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "zone-file-dropped-domains"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-zone-file-dropped-domains": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/zone-file-dropped-domains/mcp"
+    }
+  }
+}

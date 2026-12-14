@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-google-flights-fares",
+  "displayName": "Mamba Labs Google Flights Fares",
+  "version": "1.0.0",
+  "description": "MCP server for Google Flights Fares: flight prices by route and date from Google Flights. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-flights-fares",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "google-flights-fares"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-google-flights-fares": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/google-flights-fares/mcp"
+    }
+  }
+}

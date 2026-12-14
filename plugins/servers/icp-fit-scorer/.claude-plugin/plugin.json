@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-icp-fit-scorer",
+  "displayName": "Mamba Labs ICP Fit Scorer",
+  "version": "1.0.0",
+  "description": "MCP server for ICP Fit Scorer. Scores a company against your ideal customer profile with weighted signals via Apify. Returns a 0 to 100 score, a tier, and a per-signal breakdown. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/icp-fit-scorer",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "icp-fit-scorer"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-icp-fit-scorer": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/icp-fit-scorer/mcp"
+    }
+  }
+}

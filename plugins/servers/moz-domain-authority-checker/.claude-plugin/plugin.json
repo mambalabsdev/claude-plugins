@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-moz-domain-authority-checker",
+  "displayName": "Mamba Labs Moz Domain Authority Checker",
+  "version": "1.0.0",
+  "description": "MCP server for Moz Domain Authority Checker. Bulk Moz DA, PA, and Spam Score on your own Moz API token. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/moz-domain-authority-checker",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "moz-domain-authority-checker"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-moz-domain-authority-checker": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/moz-domain-authority-checker/mcp"
+    }
+  }
+}

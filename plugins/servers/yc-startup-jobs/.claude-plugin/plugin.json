@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-yc-startup-jobs",
+  "displayName": "Mamba Labs Yc Startup Jobs",
+  "version": "1.0.0",
+  "description": "MCP server for Y Combinator Startup Jobs: Work at a Startup jobs by role, company, or YC batch. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/yc-startup-jobs",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "yc-startup-jobs"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-yc-startup-jobs": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/yc-startup-jobs/mcp"
+    }
+  }
+}

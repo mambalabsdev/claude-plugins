@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-linkedin-company-page-details",
+  "displayName": "Mamba Labs LinkedIn Company Page Details",
+  "version": "1.0.0",
+  "description": "MCP server for LinkedIn Company Page Details: company size, industry, website, and followers from public LinkedIn pages. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/linkedin-company-page-details",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "linkedin-company-page-details"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-linkedin-company-page-details": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/linkedin-company-page-details/mcp"
+    }
+  }
+}

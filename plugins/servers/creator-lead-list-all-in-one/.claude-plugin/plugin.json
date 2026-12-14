@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-creator-lead-list-all-in-one",
+  "displayName": "Mamba Labs Influencer Lead List Builder",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Influencer Lead List Builder actor on Apify. Discovery, the profile read, and the link check in one run, on one flat row per creator. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/creator-lead-list-all-in-one",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "creator-lead-list-all-in-one"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-creator-lead-list-all-in-one": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/creator-lead-list-all-in-one/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-website-logo-finder",
+  "displayName": "Mamba Labs Website Logo Finder",
+  "version": "1.0.0",
+  "description": "MCP server for Website Logo Finder: company logo, favicon, icons, and brand colors from a domain. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/website-logo-finder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "website-logo-finder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-website-logo-finder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/website-logo-finder/mcp"
+    }
+  }
+}

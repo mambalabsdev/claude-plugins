@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-google-trends-scraper",
+  "displayName": "Mamba Labs Google Trends Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for Google Trends Scraper. Interest over time, regions, metros, and related queries per search term, with up to 5 terms compared. No Google login or key. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-trends-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "google-trends-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-google-trends-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/google-trends-scraper/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-public-feature-board-roadmap-monitor",
+  "displayName": "Mamba Labs Public Feature Board Roadmap Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for Public Feature Board and Roadmap Monitor. Find a company's public feature board (Canny, Featurebase, Frill, UserVoice, Productboard) and get its top requests with votes and status, plus the integrations customers ask for. Runs on Apify. Cla Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/public-feature-board-roadmap-monitor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "public-feature-board-roadmap-monitor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-public-feature-board-roadmap-monitor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/public-feature-board-roadmap-monitor/mcp"
+    }
+  }
+}

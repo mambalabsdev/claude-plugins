@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-server-change-health-monitor",
+  "displayName": "Mamba Labs Server Change Health Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for MCP Server Change and Health Monitor. Checks MCP servers for uptime and tool changes, with breaking changes marked. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/server-change-health-monitor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "server-change-health-monitor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-server-change-health-monitor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/server-change-health-monitor/mcp"
+    }
+  }
+}

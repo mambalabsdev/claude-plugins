@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-naver-blog-search",
+  "displayName": "Mamba Labs Naver Blog Search",
+  "version": "1.0.0",
+  "description": "MCP server for Naver Blog Search: Naver blog posts for keywords, with date and sort filters. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/naver-blog-search",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "naver-blog-search"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-naver-blog-search": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/naver-blog-search/mcp"
+    }
+  }
+}

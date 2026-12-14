@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-company-change-event-feed",
+  "displayName": "Mamba Labs Company Change-Event Feed (D1)",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Company Change-Event Feed actor on Apify. Monitor a company domain for changes across hiring, tech stack, funding, firmographics, and social since the last run, returned as flat Clay-ready JSON change events. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/company-change-event-feed",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "company-change-event-feed"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-company-change-event-feed": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/company-change-event-feed/mcp"
+    }
+  }
+}

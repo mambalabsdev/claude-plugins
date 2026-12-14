@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-aliexpress-search-products",
+  "displayName": "Mamba Labs Aliexpress Search Products",
+  "version": "1.0.0",
+  "description": "MCP server for AliExpress Search Products: AliExpress search results by keyword with price, rating, and units sold. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/aliexpress-search-products",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "aliexpress-search-products"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-aliexpress-search-products": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/aliexpress-search-products/mcp"
+    }
+  }
+}

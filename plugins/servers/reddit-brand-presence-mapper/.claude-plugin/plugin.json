@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-reddit-brand-presence-mapper",
+  "displayName": "Mamba Labs Reddit Brand Presence Mapper",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Reddit Brand Presence and Mention Monitor actor on Apify. Resolve a company domain to its subreddit and sample public mentions of the brand. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/reddit-brand-presence-mapper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "reddit-brand-presence-mapper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-reddit-brand-presence-mapper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/reddit-brand-presence-mapper/mcp"
+    }
+  }
+}

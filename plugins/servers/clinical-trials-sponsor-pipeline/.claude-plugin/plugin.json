@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-clinical-trials-sponsor-pipeline",
+  "displayName": "Mamba Labs Clinical Trials Sponsor Pipeline",
+  "version": "1.0.0",
+  "description": "MCP server for Clinical Trials Sponsor Pipeline: ClinicalTrials.gov trials by sponsor, condition, or drug. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/clinical-trials-sponsor-pipeline",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "clinical-trials-sponsor-pipeline"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-clinical-trials-sponsor-pipeline": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/clinical-trials-sponsor-pipeline/mcp"
+    }
+  }
+}

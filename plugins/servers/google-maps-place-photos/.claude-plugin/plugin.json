@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-google-maps-place-photos",
+  "displayName": "Mamba Labs Google Maps Place Photos",
+  "version": "1.0.0",
+  "description": "MCP server for Google Maps Place Photos. Place photos with author credits through the official Places API on your own key. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-maps-place-photos",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "google-maps-place-photos"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-google-maps-place-photos": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/google-maps-place-photos/mcp"
+    }
+  }
+}

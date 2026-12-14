@@ -1,0 +1,28 @@
+{
+  "name": "mamba-labs-web-data",
+  "displayName": "Mamba Labs Web Data",
+  "version": "1.0.0",
+  "description": "Crawl, extract, transcribe, screenshot, and audit web pages, files, search results, and developer platforms. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mcp.mambabuilt.com/docs/web-data",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm",
+    "web-data"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-web-data": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/c/web-data/mcp"
+    }
+  }
+}

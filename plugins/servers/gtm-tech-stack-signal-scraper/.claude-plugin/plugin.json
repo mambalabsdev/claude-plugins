@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-gtm-tech-stack-signal-scraper",
+  "displayName": "Mamba Labs GTM Tech Stack Signal Enrichment",
+  "version": "1.0.0",
+  "description": "MCP server for GTM Tech Stack Signal Enrichment. Detects CRM, sequencer, and marketing automation tools from a company's public website via Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/gtm-tech-stack-signal-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm-tech-stack-signal-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-gtm-tech-stack-signal-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/gtm-tech-stack-signal-scraper/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-contact-classifier",
+  "displayName": "Mamba Labs Contact Classifier",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Contact Classifier actor on Apify. Contact title in, department and seniority out, with an optional check on whether the person still holds the role. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/contact-classifier",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "contact-classifier"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-contact-classifier": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/contact-classifier/mcp"
+    }
+  }
+}

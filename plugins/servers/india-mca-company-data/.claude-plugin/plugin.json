@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-india-mca-company-data",
+  "displayName": "Mamba Labs India Mca Company Data",
+  "version": "1.0.0",
+  "description": "MCP server for India MCA Company Data: Indian company and LLP master data and directors by CIN, LLPIN, or name. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/india-mca-company-data",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "india-mca-company-data"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-india-mca-company-data": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/india-mca-company-data/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-domain-to-linkedin-url-resolver",
+  "displayName": "Mamba Labs Domain to LinkedIn URL Resolver",
+  "version": "1.0.0",
+  "description": "MCP server for Domain to LinkedIn URL Resolver. Resolves a company domain or name to its LinkedIn company URL from public search results, with confidence scoring and optional firmographics from search snippets. Never requests a LinkedIn page. Runs on Apif Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/domain-to-linkedin-url-resolver",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "domain-to-linkedin-url-resolver"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-domain-to-linkedin-url-resolver": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/domain-to-linkedin-url-resolver/mcp"
+    }
+  }
+}

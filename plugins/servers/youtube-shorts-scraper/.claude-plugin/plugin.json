@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-youtube-shorts-scraper",
+  "displayName": "Mamba Labs Youtube Shorts Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for YouTube Shorts Scraper: Shorts from channels, searches, or links with views, likes, comments, and dates. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/youtube-shorts-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "youtube-shorts-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-youtube-shorts-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/youtube-shorts-scraper/mcp"
+    }
+  }
+}

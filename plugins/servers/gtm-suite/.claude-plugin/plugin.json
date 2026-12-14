@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-gtm-suite",
+  "displayName": "Mamba Labs Mamba Labs GTM Suite",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs GTM Suite. One server exposing twenty one account-intelligence actors on Apify as tools: identity, firmographics, social presence, hiring, tech stack, job boards, funding, change feed, LinkedIn, signals, ICP scoring, and more Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/gtm-suite",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm-suite"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-gtm-suite": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/gtm-suite/mcp"
+    }
+  }
+}

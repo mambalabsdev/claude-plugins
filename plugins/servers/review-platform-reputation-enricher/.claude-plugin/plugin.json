@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-review-platform-reputation-enricher",
+  "displayName": "Mamba Labs Review Platform Reputation Enricher",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Trustpilot Reputation Enricher actor on Apify. Resolve a company domain to its Trustpilot rating, review count and claimed status. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/review-platform-reputation-enricher",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "review-platform-reputation-enricher"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-review-platform-reputation-enricher": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/review-platform-reputation-enricher/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-fda-clearance-recall-monitor",
+  "displayName": "Mamba Labs Fda Clearance Recall Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for FDA Clearance and Recall Monitor: 510(k), PMA, and recalls from openFDA. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/fda-clearance-recall-monitor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "fda-clearance-recall-monitor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-fda-clearance-recall-monitor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/fda-clearance-recall-monitor/mcp"
+    }
+  }
+}

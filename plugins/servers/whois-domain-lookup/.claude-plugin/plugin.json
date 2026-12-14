@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-whois-domain-lookup",
+  "displayName": "Mamba Labs Whois Domain Lookup",
+  "version": "1.0.0",
+  "description": "MCP server for WHOIS Domain Lookup. Registrar, creation and expiry dates, domain age, status, nameservers, and DNSSEC per domain from each registry's RDAP or WHOIS server. No key. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/whois-domain-lookup",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "whois-domain-lookup"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-whois-domain-lookup": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/whois-domain-lookup/mcp"
+    }
+  }
+}

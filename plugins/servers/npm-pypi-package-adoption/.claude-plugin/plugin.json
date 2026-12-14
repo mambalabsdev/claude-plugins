@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-npm-pypi-package-adoption",
+  "displayName": "Mamba Labs Npm Pypi Package Adoption",
+  "version": "1.0.0",
+  "description": "MCP server for npm and PyPI Package Adoption. Downloads, trend, versions, and release dates per package. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/npm-pypi-package-adoption",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "npm-pypi-package-adoption"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-npm-pypi-package-adoption": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/npm-pypi-package-adoption/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-pinterest-brand-presence-mapper",
+  "displayName": "Mamba Labs Pinterest Brand Presence Mapper",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Pinterest Brand Presence Mapper actor on Apify. Resolve a company domain to its Pinterest business account with exact follower, pin and board counts. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/pinterest-brand-presence-mapper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "pinterest-brand-presence-mapper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-pinterest-brand-presence-mapper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/pinterest-brand-presence-mapper/mcp"
+    }
+  }
+}

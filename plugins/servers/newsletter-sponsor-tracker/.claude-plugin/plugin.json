@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-newsletter-sponsor-tracker",
+  "displayName": "Mamba Labs Newsletter Sponsor Tracker",
+  "version": "1.0.0",
+  "description": "MCP server for Newsletter Sponsor Tracker. Find who sponsors a newsletter, or which newsletters a brand sponsors, from public Substack, beehiiv, and RSS archives: sponsor, domain, placements, and issue links. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/newsletter-sponsor-tracker",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "newsletter-sponsor-tracker"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-newsletter-sponsor-tracker": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/newsletter-sponsor-tracker/mcp"
+    }
+  }
+}

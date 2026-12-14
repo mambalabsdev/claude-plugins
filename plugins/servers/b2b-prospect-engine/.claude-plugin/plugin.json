@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-b2b-prospect-engine",
+  "displayName": "Mamba Labs Prospect Engine",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Prospect Engine actor on Apify. Turns a domain or a hiring keyword into enriched company records and verified contacts, with ICP scoring and per field provenance. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/b2b-prospect-engine",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "b2b-prospect-engine"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-b2b-prospect-engine": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/b2b-prospect-engine/mcp"
+    }
+  }
+}

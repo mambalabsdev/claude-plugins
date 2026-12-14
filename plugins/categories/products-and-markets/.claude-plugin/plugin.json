@@ -1,0 +1,28 @@
+{
+  "name": "mamba-labs-products-and-markets",
+  "displayName": "Mamba Labs Products and Markets",
+  "version": "1.0.0",
+  "description": "Product listings, prices, stock, reviews, app store data, travel fares, and market data. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mcp.mambabuilt.com/docs/products-and-markets",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm",
+    "products-and-markets"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-products-and-markets": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/c/products-and-markets/mcp"
+    }
+  }
+}

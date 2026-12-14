@@ -1,0 +1,28 @@
+{
+  "name": "mamba-labs-social-and-creators",
+  "displayName": "Mamba Labs Social and Creators",
+  "version": "1.0.0",
+  "description": "Posts, comments, videos, and profiles from social platforms, plus creator discovery and creator changes. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mcp.mambabuilt.com/docs/social-and-creators",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm",
+    "social-and-creators"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-social-and-creators": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/c/social-and-creators/mcp"
+    }
+  }
+}

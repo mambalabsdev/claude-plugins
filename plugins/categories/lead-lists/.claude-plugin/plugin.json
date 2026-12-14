@@ -1,0 +1,28 @@
+{
+  "name": "mamba-labs-lead-lists",
+  "displayName": "Mamba Labs Lead Lists",
+  "version": "1.0.0",
+  "description": "Build lists of companies and businesses from maps, directories, portfolios, marketplaces, and registries. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mcp.mambabuilt.com/docs/lead-lists",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm",
+    "lead-lists"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-lead-lists": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/c/lead-lists/mcp"
+    }
+  }
+}

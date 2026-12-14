@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-remote-job-boards-feed",
+  "displayName": "Mamba Labs Remote Job Boards Feed",
+  "version": "1.0.0",
+  "description": "MCP server for Remote Job Boards Feed: remote jobs from Remote OK, Himalayas, and We Work Remotely. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/remote-job-boards-feed",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "remote-job-boards-feed"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-remote-job-boards-feed": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/remote-job-boards-feed/mcp"
+    }
+  }
+}

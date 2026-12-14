@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-creator-finder",
+  "displayName": "Mamba Labs Influencer Finder",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Influencer Finder actor on Apify. Keywords or a curated niche in, influencer handles out, one flat row per creator per platform. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/creator-finder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "creator-finder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-creator-finder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/creator-finder/mcp"
+    }
+  }
+}

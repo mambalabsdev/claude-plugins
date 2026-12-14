@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-cutshort-jobs-scraper",
+  "displayName": "Mamba Labs Cutshort Jobs Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for Cutshort Jobs Scraper: India tech job listings by skill and city. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/cutshort-jobs-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "cutshort-jobs-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-cutshort-jobs-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/cutshort-jobs-scraper/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-news-site-article-archive",
+  "displayName": "Mamba Labs News Site Article Archive",
+  "version": "1.0.0",
+  "description": "MCP server for News Site Article Archive. Full article text and dates from named news sites across a past date range. No code, no AI. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/news-site-article-archive",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "news-site-article-archive"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-news-site-article-archive": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/news-site-article-archive/mcp"
+    }
+  }
+}

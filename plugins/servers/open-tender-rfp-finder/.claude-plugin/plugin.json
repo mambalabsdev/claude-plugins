@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-open-tender-rfp-finder",
+  "displayName": "Mamba Labs Open Tender Rfp Finder",
+  "version": "1.0.0",
+  "description": "MCP server for Open Tender and RFP Finder. Find open public tenders and RFPs by keyword, CPV code, and country from UK Contracts Finder, UK Find a Tender, EU TED, and CanadaBuys: one row per notice with buyer, deadline, value, codes, and link. Runs on Api Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/open-tender-rfp-finder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "open-tender-rfp-finder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-open-tender-rfp-finder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/open-tender-rfp-finder/mcp"
+    }
+  }
+}

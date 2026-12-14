@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-expert-witness-directory",
+  "displayName": "Mamba Labs Expert Witness Directory",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Expert Witness Directory actor on Apify. Expert witness and medico-legal directory records for the United States and Australia, one deduplicated record per person. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/expert-witness-directory",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "expert-witness-directory"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-expert-witness-directory": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/expert-witness-directory/mcp"
+    }
+  }
+}

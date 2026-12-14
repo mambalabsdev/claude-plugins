@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-company-identity-resolver",
+  "displayName": "Mamba Labs Company Identity Resolver (B3)",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Company Identity Resolver actor on Apify. Resolve any combination of company name, domain, or LinkedIn URL into one canonical identity tuple with per-field and overall confidence scores, returned as flat Clay-ready JSON. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/company-identity-resolver",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "company-identity-resolver"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-company-identity-resolver": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/company-identity-resolver/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-website-traffic-rank-estimator",
+  "displayName": "Mamba Labs Website Traffic Rank Estimator",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Website Traffic Rank Estimator actor on Apify. Get a research grade Tranco popularity rank and trend for any company domain. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/website-traffic-rank-estimator",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "website-traffic-rank-estimator"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-website-traffic-rank-estimator": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/website-traffic-rank-estimator/mcp"
+    }
+  }
+}

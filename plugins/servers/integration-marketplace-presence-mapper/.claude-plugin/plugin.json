@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-integration-marketplace-presence-mapper",
+  "displayName": "Mamba Labs Integration Marketplace Presence Mapper",
+  "version": "1.0.0",
+  "description": "MCP server for Integration and Marketplace Presence Mapper. Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Worksp Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/integration-marketplace-presence-mapper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "integration-marketplace-presence-mapper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-integration-marketplace-presence-mapper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/integration-marketplace-presence-mapper/mcp"
+    }
+  }
+}

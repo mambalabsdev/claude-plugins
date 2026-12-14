@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-account-hiring-watch",
+  "displayName": "Mamba Labs Account Hiring Watch",
+  "version": "1.0.0",
+  "description": "MCP server for Account Hiring Watch. Watch company domains and get only what changed since the last run: new, closed, and reposted job postings read live from 17 job boards, Greenhouse, Lever, Ashby, and Workday among them. Each row has the full job descr Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/account-hiring-watch",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "account-hiring-watch"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-account-hiring-watch": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/account-hiring-watch/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-partner-member-directory-extractor",
+  "displayName": "Mamba Labs Partner Member Directory Extractor",
+  "version": "1.0.0",
+  "description": "MCP server for Partner and Member Directory Extractor. Turn a vendor partner directory (PartnerPage, Shopify Partner Directory) or a trade body member list into one company row per listing with website, domain, tier, tags, and location. Runs on Apify. Cla Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/partner-member-directory-extractor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "partner-member-directory-extractor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-partner-member-directory-extractor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/partner-member-directory-extractor/mcp"
+    }
+  }
+}

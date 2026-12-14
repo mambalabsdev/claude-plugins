@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-product-hunt-launches-feed",
+  "displayName": "Mamba Labs Product Hunt Launches Feed",
+  "version": "1.0.0",
+  "description": "MCP server for Product Hunt Launches Feed. Daily Product Hunt launches with maker names, website, company domain, X and LinkedIn, votes, and topics. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/product-hunt-launches-feed",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "product-hunt-launches-feed"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-product-hunt-launches-feed": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/product-hunt-launches-feed/mcp"
+    }
+  }
+}

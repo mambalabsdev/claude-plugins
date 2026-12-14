@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-youtube-video-channel-scraper",
+  "displayName": "Mamba Labs Youtube Video Channel Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for YouTube Channel and Video List Scraper. Channels, playlists, and search lists as flat rows. No YouTube login needed. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/youtube-video-channel-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "youtube-video-channel-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-youtube-video-channel-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/youtube-video-channel-scraper/mcp"
+    }
+  }
+}

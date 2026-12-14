@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-gtm-job-discovery",
+  "displayName": "Mamba Labs Job Posting Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Job Posting Monitor actor on Apify. Finds companies hiring for your role keywords across job boards and returns one flat, firmographic enriched row per posting. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/gtm-job-discovery",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm-job-discovery"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-gtm-job-discovery": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/gtm-job-discovery/mcp"
+    }
+  }
+}

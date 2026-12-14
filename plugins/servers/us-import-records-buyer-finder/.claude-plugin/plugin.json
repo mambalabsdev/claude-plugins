@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-us-import-records-buyer-finder",
+  "displayName": "Mamba Labs Us Import Records Buyer Finder",
+  "version": "1.0.0",
+  "description": "MCP server for US Import Records Buyer Finder. US importers and suppliers from customs bill of lading records. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/us-import-records-buyer-finder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "us-import-records-buyer-finder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-us-import-records-buyer-finder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/us-import-records-buyer-finder/mcp"
+    }
+  }
+}

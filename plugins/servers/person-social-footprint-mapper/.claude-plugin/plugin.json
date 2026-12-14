@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-person-social-footprint-mapper",
+  "displayName": "Mamba Labs Person Social Footprint Mapper",
+  "version": "1.0.0",
+  "description": "MCP server for Person Social Footprint Mapper. Find a person's public GitHub, Bluesky, personal site, Substack, and X profiles from their name and company domain, with a match confidence per platform. No emails or phones. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/person-social-footprint-mapper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "person-social-footprint-mapper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-person-social-footprint-mapper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/person-social-footprint-mapper/mcp"
+    }
+  }
+}

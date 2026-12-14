@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-private-company-funding-history",
+  "displayName": "Mamba Labs Private Company Funding History",
+  "version": "1.0.0",
+  "description": "MCP server for Private Company Funding History. Every SEC Form D and Form C funding round a private US company filed, from EDGAR. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/private-company-funding-history",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "private-company-funding-history"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-private-company-funding-history": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/private-company-funding-history/mcp"
+    }
+  }
+}

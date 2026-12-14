@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-uk-companies-house-lookup",
+  "displayName": "Mamba Labs Uk Companies House Lookup",
+  "version": "1.0.0",
+  "description": "MCP server for UK Companies House Lookup: UK company, officer, and filing data from the public register. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/uk-companies-house-lookup",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "uk-companies-house-lookup"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-uk-companies-house-lookup": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/uk-companies-house-lookup/mcp"
+    }
+  }
+}

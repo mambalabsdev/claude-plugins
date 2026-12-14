@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-facebook-reels-scraper",
+  "displayName": "Mamba Labs Facebook Reels Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for Facebook Reels Scraper: reels from public Facebook Pages with plays and engagement. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/facebook-reels-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "facebook-reels-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-facebook-reels-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/facebook-reels-scraper/mcp"
+    }
+  }
+}

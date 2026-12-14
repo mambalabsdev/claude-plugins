@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-journalist-media-list-builder",
+  "displayName": "Mamba Labs Journalist Media List Builder",
+  "version": "1.0.0",
+  "description": "MCP server for Journalist and Media List Builder. Find journalists who recently wrote about your topics from news bylines: name, outlet, author page, article count, and latest article as proof. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/journalist-media-list-builder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "journalist-media-list-builder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-journalist-media-list-builder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/journalist-media-list-builder/mcp"
+    }
+  }
+}

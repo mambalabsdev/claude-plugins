@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-cookie-consent-audit",
+  "displayName": "Mamba Labs Cookie Consent Audit",
+  "version": "1.0.0",
+  "description": "MCP server for Cookie Consent Audit. Check a website's cookie consent behavior from an EU address: consent platform, reject on the first layer, cookies and trackers before consent and after reject, and Global Privacy Control response. Runs on Apify. Clay- Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/cookie-consent-audit",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "cookie-consent-audit"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-cookie-consent-audit": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/cookie-consent-audit/mcp"
+    }
+  }
+}

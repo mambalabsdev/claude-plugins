@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-mobile-phone-waterfall-orchestrator",
+  "displayName": "Mamba Labs Mobile Phone Waterfall Orchestrator",
+  "version": "1.0.0",
+  "description": "MCP server for Mobile Phone Waterfall. Find mobile phone numbers by chaining your own Prospeo, Lusha, ContactOut, and FullEnrich keys: one row per contact with the number, line type, country, Do Not Call flag, and the provider credits used. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/mobile-phone-waterfall-orchestrator",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "mobile-phone-waterfall-orchestrator"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-mobile-phone-waterfall-orchestrator": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/mobile-phone-waterfall-orchestrator/mcp"
+    }
+  }
+}

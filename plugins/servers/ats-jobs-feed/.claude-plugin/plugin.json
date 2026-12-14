@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-ats-jobs-feed",
+  "displayName": "Mamba Labs ATS Jobs Feed",
+  "version": "1.0.0",
+  "description": "MCP server for ATS Jobs Feed. Every open job for a list of companies from their own Greenhouse, Lever, Ashby, Workday, and 13 other ATS boards, one row per job with the company domain. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/ats-jobs-feed",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "ats-jobs-feed"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-ats-jobs-feed": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/ats-jobs-feed/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-person-linkedin-url-resolver",
+  "displayName": "Mamba Labs Person Linkedin URL Resolver",
+  "version": "1.0.0",
+  "description": "MCP server for Person LinkedIn URL Resolver. Find a person's LinkedIn profile URL from their name and company, with a match confidence and a current or former employer flag, read from Google result pages. Never opens LinkedIn. Runs on Apify. Clay-ready ou Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/person-linkedin-url-resolver",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "person-linkedin-url-resolver"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-person-linkedin-url-resolver": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/person-linkedin-url-resolver/mcp"
+    }
+  }
+}

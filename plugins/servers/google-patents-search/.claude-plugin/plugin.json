@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-google-patents-search",
+  "displayName": "Mamba Labs Google Patents Search",
+  "version": "1.0.0",
+  "description": "MCP server for Google Patents Search: patents by keyword, assignee, inventor, and date from Google Patents. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-patents-search",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "google-patents-search"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-google-patents-search": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/google-patents-search/mcp"
+    }
+  }
+}

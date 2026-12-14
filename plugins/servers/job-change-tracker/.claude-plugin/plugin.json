@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-job-change-tracker",
+  "displayName": "Mamba Labs Job Change Tracker",
+  "version": "1.0.0",
+  "description": "MCP server for Job Change Tracker. Send the contacts in your CRM. Get one row back per person: where they work now, their title, when they started, their role history, and whether they left the company you know them at, landed somewhere new, or moved up i Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/job-change-tracker",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "job-change-tracker"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-job-change-tracker": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/job-change-tracker/mcp"
+    }
+  }
+}

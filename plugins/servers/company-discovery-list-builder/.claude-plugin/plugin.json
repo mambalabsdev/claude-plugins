@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-company-discovery-list-builder",
+  "displayName": "Mamba Labs Company Discovery List Builder",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Company Discovery List Builder actor on Apify. Market definition in, companies out: companies hiring for a role, or US SEC filers whose filings mention a phrase. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/company-discovery-list-builder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "company-discovery-list-builder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-company-discovery-list-builder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/company-discovery-list-builder/mcp"
+    }
+  }
+}

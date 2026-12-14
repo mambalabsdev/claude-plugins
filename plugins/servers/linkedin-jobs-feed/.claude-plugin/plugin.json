@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-linkedin-jobs-feed",
+  "displayName": "Mamba Labs Linkedin Jobs Feed",
+  "version": "1.0.0",
+  "description": "MCP server for LinkedIn Jobs Feed. Search LinkedIn jobs by keyword and location and get one row per job with the employer website domain, description, seniority, and applicants. No login. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/linkedin-jobs-feed",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "linkedin-jobs-feed"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-linkedin-jobs-feed": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/linkedin-jobs-feed/mcp"
+    }
+  }
+}

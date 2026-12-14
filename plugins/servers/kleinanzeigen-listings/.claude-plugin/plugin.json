@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-kleinanzeigen-listings",
+  "displayName": "Mamba Labs Kleinanzeigen Listings",
+  "version": "1.0.0",
+  "description": "MCP server for Kleinanzeigen Listings. Kleinanzeigen.de listings by keyword or search URL, with price and location. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/kleinanzeigen-listings",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "kleinanzeigen-listings"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-kleinanzeigen-listings": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/kleinanzeigen-listings/mcp"
+    }
+  }
+}

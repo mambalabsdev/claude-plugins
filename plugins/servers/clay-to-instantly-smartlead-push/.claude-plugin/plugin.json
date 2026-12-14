@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-clay-to-instantly-smartlead-push",
+  "displayName": "Mamba Labs Clay to Instantly Smartlead Push",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Sequencer Lead Push actor on Apify. Pushes enriched lead rows into an Instantly or Smartlead campaign with ICP score gating, deduplication and a zero-write dry run. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/clay-to-instantly-smartlead-push",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "clay-to-instantly-smartlead-push"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-clay-to-instantly-smartlead-push": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/clay-to-instantly-smartlead-push/mcp"
+    }
+  }
+}

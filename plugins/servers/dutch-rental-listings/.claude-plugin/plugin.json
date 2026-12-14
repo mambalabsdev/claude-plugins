@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-dutch-rental-listings",
+  "displayName": "Mamba Labs Dutch Rental Listings",
+  "version": "1.0.0",
+  "description": "MCP server for Netherlands Rental Listings. Kamernet, HousingAnywhere, and anti-squat agency listings in one list. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/dutch-rental-listings",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "dutch-rental-listings"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-dutch-rental-listings": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/dutch-rental-listings/mcp"
+    }
+  }
+}

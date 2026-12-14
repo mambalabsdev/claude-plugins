@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-ecommerce-store-discovery",
+  "displayName": "Mamba Labs Ecommerce Store Discovery",
+  "version": "1.0.0",
+  "description": "MCP server for Ecommerce Store Discovery. Shopify, WooCommerce, or BigCommerce stores that sell a product, each confirmed on its own homepage, with platform evidence, payments, product count, Tranco rank, and contact links. Runs on Apify. Clay-ready outpu Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/ecommerce-store-discovery",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "ecommerce-store-discovery"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-ecommerce-store-discovery": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/ecommerce-store-discovery/mcp"
+    }
+  }
+}

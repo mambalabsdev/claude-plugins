@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-discord-server-directory",
+  "displayName": "Mamba Labs Discord Server Directory",
+  "version": "1.0.0",
+  "description": "MCP server for Discord Server Directory: public Discord servers by keyword or category with member counts. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/discord-server-directory",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "discord-server-directory"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-discord-server-directory": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/discord-server-directory/mcp"
+    }
+  }
+}

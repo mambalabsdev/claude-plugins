@@ -1,0 +1,28 @@
+{
+  "name": "mamba-labs-company-signals",
+  "displayName": "Mamba Labs Company Signals",
+  "version": "1.0.0",
+  "description": "Buying signals about target accounts: hiring, funding, tech stack, ads, news, launches, and change events read from public sources. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mcp.mambabuilt.com/docs/company-signals",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm",
+    "company-signals"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-company-signals": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/c/company-signals/mcp"
+    }
+  }
+}

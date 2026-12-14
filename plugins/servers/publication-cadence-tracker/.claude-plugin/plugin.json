@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-publication-cadence-tracker",
+  "displayName": "Mamba Labs Publication Cadence Tracker",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Publication Cadence Tracker actor on Apify. Give it a company domain and it returns how much long-form work that company publishes per month and whether the rate is rising or falling, as flat Clay-ready JSON. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/publication-cadence-tracker",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "publication-cadence-tracker"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-publication-cadence-tracker": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/publication-cadence-tracker/mcp"
+    }
+  }
+}

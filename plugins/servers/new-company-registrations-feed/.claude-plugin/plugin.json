@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-new-company-registrations-feed",
+  "displayName": "Mamba Labs New Company Registrations Feed",
+  "version": "1.0.0",
+  "description": "MCP server for New Company Registrations Feed. Find companies newly registered in UK Companies House, Norway Brreg, Finland PRH, and France BODACC, filtered by date, industry code, activity, name, and place: one row per company with number, type, address, Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/new-company-registrations-feed",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "new-company-registrations-feed"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-new-company-registrations-feed": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/new-company-registrations-feed/mcp"
+    }
+  }
+}

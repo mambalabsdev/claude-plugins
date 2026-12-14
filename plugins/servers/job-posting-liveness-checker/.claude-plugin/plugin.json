@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-job-posting-liveness-checker",
+  "displayName": "Mamba Labs Job Posting Liveness Checker",
+  "version": "1.0.0",
+  "description": "MCP server for Job Posting Liveness Checker. Check if job postings are still open, with posted date and age. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/job-posting-liveness-checker",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "job-posting-liveness-checker"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-job-posting-liveness-checker": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/job-posting-liveness-checker/mcp"
+    }
+  }
+}

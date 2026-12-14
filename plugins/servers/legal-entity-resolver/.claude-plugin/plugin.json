@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-legal-entity-resolver",
+  "displayName": "Mamba Labs Legal Entity Resolver",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Legal Entity Resolver actor on Apify. Company domain in, the registered legal entity out: legal name, company number, jurisdiction, status, LEI and VAT number. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/legal-entity-resolver",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "legal-entity-resolver"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-legal-entity-resolver": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/legal-entity-resolver/mcp"
+    }
+  }
+}

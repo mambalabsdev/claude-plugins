@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-google-play-app-details",
+  "displayName": "Mamba Labs Google Play App Details",
+  "version": "1.0.0",
+  "description": "MCP server for Google Play App Details: ratings, installs, price, and developer links for Android apps. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-play-app-details",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "google-play-app-details"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-google-play-app-details": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/google-play-app-details/mcp"
+    }
+  }
+}

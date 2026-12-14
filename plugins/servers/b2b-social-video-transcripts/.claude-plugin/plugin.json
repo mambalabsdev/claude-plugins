@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-b2b-social-video-transcripts",
+  "displayName": "Mamba Labs B2B Social Video Transcripts",
+  "version": "1.0.0",
+  "description": "MCP server for B2B Social Video Transcripts: transcripts and outbound signals from TikTok, Reels, X, Threads, podcasts, and Wistia. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/b2b-social-video-transcripts",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "b2b-social-video-transcripts"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-b2b-social-video-transcripts": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/b2b-social-video-transcripts/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-github-followers-following-export",
+  "displayName": "Mamba Labs Github Followers Following Export",
+  "version": "1.0.0",
+  "description": "MCP server for GitHub Followers and Following Export. Full follower and following lists of public GitHub accounts, with a completeness report per list. No GitHub login needed. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/github-followers-following-export",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "github-followers-following-export"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-github-followers-following-export": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/github-followers-following-export/mcp"
+    }
+  }
+}

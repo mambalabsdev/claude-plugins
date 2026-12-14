@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-creator-profile-reader",
+  "displayName": "Mamba Labs Influencer Profile Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Influencer Profile Scraper actor on Apify. Creator handles or profile URLs in, one profile row out per creator. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/creator-profile-reader",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "creator-profile-reader"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-creator-profile-reader": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/creator-profile-reader/mcp"
+    }
+  }
+}

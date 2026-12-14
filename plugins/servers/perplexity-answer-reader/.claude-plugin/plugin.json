@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-perplexity-answer-reader",
+  "displayName": "Mamba Labs Perplexity Answer Reader",
+  "version": "1.0.0",
+  "description": "MCP server for Perplexity Answer Reader. Ask Perplexity on your own API key and get answers with cited sources. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/perplexity-answer-reader",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "perplexity-answer-reader"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-perplexity-answer-reader": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/perplexity-answer-reader/mcp"
+    }
+  }
+}

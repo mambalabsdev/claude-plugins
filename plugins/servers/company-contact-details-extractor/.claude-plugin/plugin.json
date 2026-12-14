@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-company-contact-details-extractor",
+  "displayName": "Mamba Labs Company Contact Details Extractor",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Company Contact Details Extractor actor on Apify. Find a company contact page and extract role emails, a phone number and a postal address. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/company-contact-details-extractor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "company-contact-details-extractor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-company-contact-details-extractor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/company-contact-details-extractor/mcp"
+    }
+  }
+}

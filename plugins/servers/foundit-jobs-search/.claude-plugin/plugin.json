@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-foundit-jobs-search",
+  "displayName": "Mamba Labs Foundit Jobs Search",
+  "version": "1.0.0",
+  "description": "MCP server for Foundit Jobs Search. Jobs in India, Singapore, and Malaysia by keyword and city. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/foundit-jobs-search",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "foundit-jobs-search"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-foundit-jobs-search": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/foundit-jobs-search/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-career-change-signal-engine",
+  "displayName": "Mamba Labs Career Change Signal Engine",
+  "version": "1.0.0",
+  "description": "MCP server for Career Change Signal Engine. Career Change Signal Engine reads the people on your watch list and returns only what changed since you last checked: who left, who landed where, who replaced them, and who started after a role closed. Every row Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/career-change-signal-engine",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "career-change-signal-engine"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-career-change-signal-engine": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/career-change-signal-engine/mcp"
+    }
+  }
+}

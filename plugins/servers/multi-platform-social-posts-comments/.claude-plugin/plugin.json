@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-multi-platform-social-posts-comments",
+  "displayName": "Mamba Labs Multi Platform Social Posts Comments",
+  "version": "1.0.0",
+  "description": "MCP server for Multi Platform Social Posts and Comments. Public posts and comments from 6 platforms in one row layout. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/multi-platform-social-posts-comments",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "multi-platform-social-posts-comments"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-multi-platform-social-posts-comments": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/multi-platform-social-posts-comments/mcp"
+    }
+  }
+}

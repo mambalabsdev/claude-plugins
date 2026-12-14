@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-google-sheets-import-export",
+  "displayName": "Mamba Labs Google Sheets Import Export",
+  "version": "1.0.0",
+  "description": "MCP server for Google Sheets Import and Export. Read a Google Sheet into rows or write rows into a sheet, on your own Google credentials. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-sheets-import-export",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "google-sheets-import-export"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-google-sheets-import-export": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/google-sheets-import-export/mcp"
+    }
+  }
+}

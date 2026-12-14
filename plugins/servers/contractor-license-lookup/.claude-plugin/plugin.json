@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-contractor-license-lookup",
+  "displayName": "Mamba Labs Contractor License Lookup",
+  "version": "1.0.0",
+  "description": "MCP server for Contractor License Lookup. Look up contractor licenses or list licensed contractors by trade and city from the California, Texas, Washington, Oregon, and Louisiana state boards: license number, status, expiration, classifications, owners, a Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/contractor-license-lookup",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "contractor-license-lookup"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-contractor-license-lookup": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/contractor-license-lookup/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-workplace-program-detector",
+  "displayName": "Mamba Labs Workplace Program Detector",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Workplace Program Detector actor on Apify. Detects which people programs a company publishes: employee resource groups, DEI, wellbeing, learning, parental leave and volunteering. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/workplace-program-detector",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "workplace-program-detector"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-workplace-program-detector": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/workplace-program-detector/mcp"
+    }
+  }
+}

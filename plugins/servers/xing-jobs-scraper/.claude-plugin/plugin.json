@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-xing-jobs-scraper",
+  "displayName": "Mamba Labs Xing Jobs Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for XING Jobs Scraper: XING job listings by keyword and location. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/xing-jobs-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "xing-jobs-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-xing-jobs-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/xing-jobs-scraper/mcp"
+    }
+  }
+}

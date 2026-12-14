@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-research-topic-institutions-authors",
+  "displayName": "Mamba Labs Research Topic Institutions Authors",
+  "version": "1.0.0",
+  "description": "MCP server for Research Topic Institutions and Authors. Turn a research topic into ranked institutions and authors from OpenAlex, with newest papers. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/research-topic-institutions-authors",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "research-topic-institutions-authors"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-research-topic-institutions-authors": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/research-topic-institutions-authors/mcp"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "mamba-labs-jobs-and-hiring",
+  "displayName": "Mamba Labs Jobs and Hiring",
+  "version": "1.0.0",
+  "description": "Read job postings from job boards and company career pages, and check whether a posting is still live. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mcp.mambabuilt.com/docs/jobs-and-hiring",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "gtm",
+    "jobs-and-hiring"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-jobs-and-hiring": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/c/jobs-and-hiring/mcp"
+    }
+  }
+}

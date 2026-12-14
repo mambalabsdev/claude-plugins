@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-competitor-price-stock-changelog-monitor",
+  "displayName": "Mamba Labs Competitor Price Stock Changelog Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for Competitor Price, Stock, and Changelog Monitor. Watch competitor stores and SaaS sites and get only what changed since the last run: price, sale price, and stock per variant, new and removed products, plan prices, and changelog entries. Run Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/competitor-price-stock-changelog-monitor",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "competitor-price-stock-changelog-monitor"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-competitor-price-stock-changelog-monitor": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/competitor-price-stock-changelog-monitor/mcp"
+    }
+  }
+}

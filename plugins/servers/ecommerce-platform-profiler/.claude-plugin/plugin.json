@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-ecommerce-platform-profiler",
+  "displayName": "Mamba Labs Ecommerce Platform Profiler",
+  "version": "1.0.0",
+  "description": "MCP server for the Mamba Labs Ecommerce Platform Profiler actor on Apify. Detect the ecommerce platform, payment providers and catalogue size behind a storefront. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/ecommerce-platform-profiler",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "ecommerce-platform-profiler"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-ecommerce-platform-profiler": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/ecommerce-platform-profiler/mcp"
+    }
+  }
+}

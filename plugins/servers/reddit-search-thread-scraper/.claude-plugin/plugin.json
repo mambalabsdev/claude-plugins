@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-reddit-search-thread-scraper",
+  "displayName": "Mamba Labs Reddit Search Thread Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for Reddit Search and Thread Scraper. Reddit posts and comments by keyword, subreddit, or thread URL. Arctic Shift archive plus your own Serper or Brave key for search across all of Reddit. No Reddit login. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/reddit-search-thread-scraper",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "reddit-search-thread-scraper"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-reddit-search-thread-scraper": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/reddit-search-thread-scraper/mcp"
+    }
+  }
+}

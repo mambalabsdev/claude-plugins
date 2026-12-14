@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-recent-funding-rounds-feed",
+  "displayName": "Mamba Labs Recent Funding Rounds Feed",
+  "version": "1.0.0",
+  "description": "MCP server for Recent Funding Rounds Feed. Find US companies that just raised private funding, from SEC Form D filings: company, domain, amount raised and offered, securities, investors count, executives and directors, address, and phone, filtered by date Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/recent-funding-rounds-feed",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "recent-funding-rounds-feed"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-recent-funding-rounds-feed": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/recent-funding-rounds-feed/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-sanctions-list-screening",
+  "displayName": "Mamba Labs Sanctions List Screening",
+  "version": "1.0.0",
+  "description": "MCP server for Sanctions List Screening: names against OFAC, UN, EU, and UK sanctions lists. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/sanctions-list-screening",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "sanctions-list-screening"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-sanctions-list-screening": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/sanctions-list-screening/mcp"
+    }
+  }
+}

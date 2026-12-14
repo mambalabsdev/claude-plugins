@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-threads-profile-posts",
+  "displayName": "Mamba Labs Threads Profile and Posts",
+  "version": "1.0.0",
+  "description": "MCP server for Threads Profile and Posts: public Threads profiles with follower counts and their newest posts. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/threads-profile-posts",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "threads-profile-posts"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-threads-profile-posts": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/threads-profile-posts/mcp"
+    }
+  }
+}

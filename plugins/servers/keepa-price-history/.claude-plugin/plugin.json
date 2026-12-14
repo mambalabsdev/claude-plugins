@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-keepa-price-history",
+  "displayName": "Mamba Labs Keepa Price History",
+  "version": "1.0.0",
+  "description": "MCP server for Keepa Price History. Amazon price and sales rank history per ASIN on your own Keepa API key. Runs on Apify. Clay-ready output. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/keepa-price-history",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "keepa-price-history"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-keepa-price-history": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/keepa-price-history/mcp"
+    }
+  }
+}

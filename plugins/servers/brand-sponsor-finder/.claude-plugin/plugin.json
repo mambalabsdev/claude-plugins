@@ -1,0 +1,27 @@
+{
+  "name": "mamba-labs-brand-sponsor-finder",
+  "displayName": "Mamba Labs Brand Sponsor Finder",
+  "version": "1.0.0",
+  "description": "MCP server for Brand Sponsor Finder. Find brands that pay creators in a niche, from YouTube descriptions, podcast show notes, newsletters, event sponsor pages, partnership jobs, and creator programs, with evidence links. Runs on Apify. Hosted MCP connector; runs bill to your own Apify account.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/brand-sponsor-finder",
+  "repository": "https://github.com/mambalabsdev/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "remote",
+    "apify",
+    "brand-sponsor-finder"
+  ],
+  "icon": "./icon.png",
+  "mcpServers": {
+    "mamba-labs-brand-sponsor-finder": {
+      "type": "http",
+      "url": "https://mcp.mambabuilt.com/brand-sponsor-finder/mcp"
+    }
+  }
+}
