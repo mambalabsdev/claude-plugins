@@ -17,7 +17,8 @@
     "apify",
     "amazon-top-reviews-scraper"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-amazon-top-reviews-scraper": {
       "type": "http",

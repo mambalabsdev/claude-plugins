@@ -17,7 +17,8 @@
     "apify",
     "linkedin-jobs-feed"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-linkedin-jobs-feed": {
       "type": "http",

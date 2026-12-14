@@ -17,7 +17,8 @@
     "apify",
     "local-rank-map-pack-tracker"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-local-rank-map-pack-tracker": {
       "type": "http",

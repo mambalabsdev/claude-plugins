@@ -18,7 +18,8 @@
     "gtm",
     "products-and-markets"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-products-and-markets": {
       "type": "http",

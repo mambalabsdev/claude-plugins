@@ -17,7 +17,8 @@
     "apify",
     "bbb-business-search"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-bbb-business-search": {
       "type": "http",

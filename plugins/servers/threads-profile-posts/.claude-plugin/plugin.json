@@ -17,7 +17,8 @@
     "apify",
     "threads-profile-posts"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-threads-profile-posts": {
       "type": "http",

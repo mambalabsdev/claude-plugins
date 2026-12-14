@@ -17,7 +17,8 @@
     "apify",
     "dutch-rental-listings"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-dutch-rental-listings": {
       "type": "http",

@@ -17,7 +17,8 @@
     "apify",
     "us-warn-layoff-notices"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-us-warn-layoff-notices": {
       "type": "http",

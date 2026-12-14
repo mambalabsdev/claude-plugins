@@ -17,7 +17,8 @@
     "apify",
     "streaming-subscription-prices-by-country"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-streaming-subscription-prices-by-country": {
       "type": "http",

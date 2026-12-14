@@ -17,7 +17,8 @@
     "apify",
     "wcag-accessibility-audit"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-wcag-accessibility-audit": {
       "type": "http",

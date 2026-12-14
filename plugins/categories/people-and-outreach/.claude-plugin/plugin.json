@@ -18,7 +18,8 @@
     "gtm",
     "people-and-outreach"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-people-and-outreach": {
       "type": "http",

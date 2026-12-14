@@ -17,7 +17,8 @@
     "apify",
     "competitor-price-stock-changelog-monitor"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-competitor-price-stock-changelog-monitor": {
       "type": "http",

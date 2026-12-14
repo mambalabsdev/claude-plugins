@@ -17,7 +17,8 @@
     "apify",
     "sec-edgar-filings-search"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-sec-edgar-filings-search": {
       "type": "http",

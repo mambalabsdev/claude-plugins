@@ -17,7 +17,8 @@
     "apify",
     "keepa-price-history"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-keepa-price-history": {
       "type": "http",

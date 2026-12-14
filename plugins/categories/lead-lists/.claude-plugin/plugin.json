@@ -18,7 +18,8 @@
     "gtm",
     "lead-lists"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-lead-lists": {
       "type": "http",

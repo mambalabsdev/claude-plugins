@@ -17,7 +17,8 @@
     "apify",
     "wikidata-company-facts"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-wikidata-company-facts": {
       "type": "http",

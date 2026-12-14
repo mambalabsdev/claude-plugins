@@ -17,7 +17,8 @@
     "apify",
     "brand-sponsor-finder"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-brand-sponsor-finder": {
       "type": "http",

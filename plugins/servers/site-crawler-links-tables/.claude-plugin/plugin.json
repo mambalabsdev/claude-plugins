@@ -17,7 +17,8 @@
     "apify",
     "site-crawler-links-tables"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-site-crawler-links-tables": {
       "type": "http",

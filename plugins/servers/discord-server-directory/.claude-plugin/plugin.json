@@ -17,7 +17,8 @@
     "apify",
     "discord-server-directory"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-discord-server-directory": {
       "type": "http",

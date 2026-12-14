@@ -17,7 +17,8 @@
     "apify",
     "luma-events-scraper"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-luma-events-scraper": {
       "type": "http",

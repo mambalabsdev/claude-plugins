@@ -17,7 +17,8 @@
     "apify",
     "ticketmaster-event-prices"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-ticketmaster-event-prices": {
       "type": "http",

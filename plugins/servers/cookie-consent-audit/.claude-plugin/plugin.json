@@ -17,7 +17,8 @@
     "apify",
     "cookie-consent-audit"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-cookie-consent-audit": {
       "type": "http",

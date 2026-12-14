@@ -17,7 +17,8 @@
     "apify",
     "telegram-channel-messages"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-telegram-channel-messages": {
       "type": "http",

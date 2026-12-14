@@ -17,7 +17,8 @@
     "apify",
     "facebook-reels-scraper"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-facebook-reels-scraper": {
       "type": "http",

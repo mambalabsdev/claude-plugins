@@ -17,7 +17,8 @@
     "apify",
     "bluesky-brand-presence-mapper"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-bluesky-brand-presence-mapper": {
       "type": "http",

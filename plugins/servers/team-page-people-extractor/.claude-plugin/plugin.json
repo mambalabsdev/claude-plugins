@@ -17,7 +17,8 @@
     "apify",
     "team-page-people-extractor"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-team-page-people-extractor": {
       "type": "http",

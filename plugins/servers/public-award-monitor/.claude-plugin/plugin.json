@@ -17,7 +17,8 @@
     "apify",
     "public-award-monitor"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-public-award-monitor": {
       "type": "http",

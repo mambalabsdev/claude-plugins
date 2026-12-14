@@ -17,7 +17,8 @@
     "apify",
     "gtm-suite"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-gtm-suite": {
       "type": "http",

@@ -17,7 +17,8 @@
     "apify",
     "medium-articles-scraper"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-medium-articles-scraper": {
       "type": "http",

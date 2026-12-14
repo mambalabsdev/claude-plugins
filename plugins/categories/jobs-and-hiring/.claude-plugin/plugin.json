@@ -18,7 +18,8 @@
     "gtm",
     "jobs-and-hiring"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-jobs-and-hiring": {
       "type": "http",

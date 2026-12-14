@@ -39,13 +39,13 @@ def bundle(path, name, display, desc, url, homepage, keywords, icon_src):
     if os.path.exists(path):
         shutil.rmtree(path)
     os.makedirs(os.path.join(path, '.claude-plugin'))
-    shutil.copy(icon_src, os.path.join(path, 'icon.png'))
+    shutil.copy(icon_src, os.path.join(path, '.claude-plugin', 'icon.png'))
     rel = os.path.relpath(path, ROOT)
     manifest = {
         'name': name, 'displayName': display, 'version': VERSION, 'description': desc,
         'author': AUTHOR, 'homepage': homepage,
         'repository': 'https://github.com/mambalabsdev/claude-plugins', 'license': 'MIT',
-        'keywords': keywords, 'icon': './icon.png',
+        'keywords': keywords, 'icon': '.claude-plugin/icon.png', 'privacyPolicyUrl': PRIVACY,
         'mcpServers': {name: {'type': 'http', 'url': url}},
     }
     json.dump(manifest, open(os.path.join(path, '.claude-plugin', 'plugin.json'), 'w'), indent=2)

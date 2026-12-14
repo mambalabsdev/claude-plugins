@@ -17,7 +17,8 @@
     "apify",
     "x-brand-presence-mapper"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
     "mamba-labs-x-brand-presence-mapper": {
       "type": "http",
