@@ -1,29 +1,28 @@
 {
   "name": "mamba-labs-lead-lists",
   "displayName": "Mamba Labs Lead Lists",
-  "version": "1.0.0",
-  "description": "Build lists of companies and businesses from maps, directories, portfolios, marketplaces, and registries. Hosted MCP connector; runs bill to your own Apify account.",
+  "version": "1.1.0",
+  "description": "Build lists of companies and businesses from maps, directories, portfolios, marketplaces, and registries. Runs 16 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
     "url": "https://mambabuilt.com"
   },
-  "homepage": "https://mcp.mambabuilt.com/docs/lead-lists",
+  "homepage": "https://apify.com/mambalabs",
   "repository": "https://github.com/mambalabsdev/claude-plugins",
   "license": "MIT",
   "keywords": [
     "mcp",
     "remote",
     "apify",
-    "gtm",
     "lead-lists"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
-    "mamba-labs-lead-lists": {
+    "apify-lead-lists": {
       "type": "http",
-      "url": "https://mcp.mambabuilt.com/c/lead-lists/mcp"
+      "url": "https://mcp.apify.com/?tools=mambalabs/bbb-business-search,mambalabs/company-discovery-list-builder,mambalabs/contractor-license-lookup,mambalabs/ecommerce-store-discovery,mambalabs/europages-suppliers,mambalabs/eventbrite-events-scraper,mambalabs/expert-witness-directory,mambalabs/google-maps-places-scraper,mambalabs/houzz-professionals,mambalabs/hubspot-salesforce-partner-directory,mambalabs/local-business-lead-builder,mambalabs/lookalike-company-finder,mambalabs/luma-events-scraper,mambalabs/manufacturer-supplier-finder,mambalabs/partner-member-directory-extractor,mambalabs/us-building-permits"
     }
   }
 }

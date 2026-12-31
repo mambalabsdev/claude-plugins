@@ -1,29 +1,28 @@
 {
   "name": "mamba-labs-social-and-creators",
   "displayName": "Mamba Labs Social and Creators",
-  "version": "1.0.0",
-  "description": "Posts, comments, videos, and profiles from social platforms, plus creator discovery and creator changes. Hosted MCP connector; runs bill to your own Apify account.",
+  "version": "1.1.0",
+  "description": "Posts, comments, videos, and profiles from social platforms, plus creator discovery and creator changes. Runs 17 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
     "url": "https://mambabuilt.com"
   },
-  "homepage": "https://mcp.mambabuilt.com/docs/social-and-creators",
+  "homepage": "https://apify.com/mambalabs",
   "repository": "https://github.com/mambalabsdev/claude-plugins",
   "license": "MIT",
   "keywords": [
     "mcp",
     "remote",
     "apify",
-    "gtm",
     "social-and-creators"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
-    "mamba-labs-social-and-creators": {
+    "apify-social-and-creators": {
       "type": "http",
-      "url": "https://mcp.mambabuilt.com/c/social-and-creators/mcp"
+      "url": "https://mcp.apify.com/?tools=mambalabs/creator-finder,mambalabs/dailymotion-video-search,mambalabs/discord-server-directory,mambalabs/facebook-posts-scraper,mambalabs/facebook-reels-scraper,mambalabs/kick-channels-streams,mambalabs/likee-creators-videos,mambalabs/medium-articles-scraper,mambalabs/naver-blog-search,mambalabs/substack-scraper,mambalabs/telegram-channel-messages,mambalabs/threads-profile-posts,mambalabs/tiktok-video-stats,mambalabs/youtube-channel-email-finder,mambalabs/youtube-channel-transcript-extractor,mambalabs/youtube-shorts-scraper,mambalabs/youtube-video-channel-scraper"
     }
   }
 }

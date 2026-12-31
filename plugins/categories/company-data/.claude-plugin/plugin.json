@@ -1,29 +1,28 @@
 {
   "name": "mamba-labs-company-data",
   "displayName": "Mamba Labs Company Data",
-  "version": "1.0.0",
-  "description": "Turn a company name or domain into firmographics, identity, registry records, filings, social presence, and domain facts. Hosted MCP connector; runs bill to your own Apify account.",
+  "version": "1.1.0",
+  "description": "Turn a company name or domain into firmographics, identity, registry records, filings, social presence, and domain facts. Runs 28 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
     "url": "https://mambabuilt.com"
   },
-  "homepage": "https://mcp.mambabuilt.com/docs/company-data",
+  "homepage": "https://apify.com/mambalabs",
   "repository": "https://github.com/mambalabsdev/claude-plugins",
   "license": "MIT",
   "keywords": [
     "mcp",
     "remote",
     "apify",
-    "gtm",
     "company-data"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
-    "mamba-labs-company-data": {
+    "apify-company-data": {
       "type": "http",
-      "url": "https://mcp.mambabuilt.com/c/company-data/mcp"
+      "url": "https://mcp.apify.com/?tools=mambalabs/agent-accessibility-auditor,mambalabs/agent-brokerage-resolver,mambalabs/bluesky-brand-presence-mapper,mambalabs/brazil-cnpj-company-data,mambalabs/clinical-trials-sponsor-pipeline,mambalabs/company-social-presence-mapper,mambalabs/domain-to-linkedin-url-resolver,mambalabs/ecommerce-platform-profiler,mambalabs/form-5500-benefit-plans,mambalabs/healthcare-provider-npi-enricher,mambalabs/india-mca-company-data,mambalabs/linkedin-company-page-details,mambalabs/linkedin-company-presence-mapper,mambalabs/meta-brand-presence-mapper,mambalabs/outbound-infrastructure-fingerprint,mambalabs/pinterest-brand-presence-mapper,mambalabs/property-owner-records,mambalabs/review-platform-reputation-enricher,mambalabs/sanctions-list-screening,mambalabs/sec-edgar-filings-search,mambalabs/sec-form4-insider-trades,mambalabs/spain-company-directory,mambalabs/talent-agency-lookup,mambalabs/tiktok-brand-presence-mapper,mambalabs/uk-companies-house-lookup,mambalabs/website-logo-finder,mambalabs/whois-domain-lookup,mambalabs/wikidata-company-facts"
     }
   }
 }

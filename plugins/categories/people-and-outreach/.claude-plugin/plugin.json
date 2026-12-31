@@ -1,29 +1,28 @@
 {
   "name": "mamba-labs-people-and-outreach",
   "displayName": "Mamba Labs People and Outreach",
-  "version": "1.0.0",
-  "description": "Find and qualify the people at an account, find and verify their email or phone, score fit, and push leads to a sequencer. Hosted MCP connector; runs bill to your own Apify account.",
+  "version": "1.1.0",
+  "description": "Find and qualify the people at an account, find and verify their email or phone, score fit, and push leads to a sequencer. Runs 8 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
     "url": "https://mambabuilt.com"
   },
-  "homepage": "https://mcp.mambabuilt.com/docs/people-and-outreach",
+  "homepage": "https://apify.com/mambalabs",
   "repository": "https://github.com/mambalabsdev/claude-plugins",
   "license": "MIT",
   "keywords": [
     "mcp",
     "remote",
     "apify",
-    "gtm",
     "people-and-outreach"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
-    "mamba-labs-people-and-outreach": {
+    "apify-people-and-outreach": {
       "type": "http",
-      "url": "https://mcp.mambabuilt.com/c/people-and-outreach/mcp"
+      "url": "https://mcp.apify.com/?tools=mambalabs/company-contact-details-extractor,mambalabs/contact-classifier,mambalabs/b2b-buying-signals-hiring-tech-stack-intent-for-clay,mambalabs/gtm-hiring-signal-scraper,mambalabs/journalist-media-list-builder,mambalabs/lead-file-import-checker,mambalabs/person-linkedin-url-resolver,mambalabs/website-phrase-business-model-classifier"
     }
   }
 }

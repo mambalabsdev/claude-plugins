@@ -1,27 +1,44 @@
 # Mamba Labs Company Signals
 
-Buying signals about target accounts: hiring, funding, tech stack, ads, news, launches, and change events read from public sources. Hosted MCP connector; runs bill to your own Apify account.
+Buying signals about target accounts: hiring, funding, tech stack, ads, news, launches, and change events read from public sources.
 
 ## What it does
 
-This plugin connects Claude to the hosted Mamba Labs MCP connector at https://mcp.mambabuilt.com/c/company-signals/mcp. Nothing runs on your computer.
+This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 16 Mamba Labs Actors. Nothing runs on your computer.
+
+- AI Tooling Detector: https://apify.com/mambalabs/ai-tooling-detector
+- Company Change Event Feed with Top Change Digest: https://apify.com/mambalabs/company-change-event-feed
+- Event Presence Index: Conferences a Company Attends: https://apify.com/mambalabs/event-presence-index
+- Funding and Press Signal Scanner: Track New Events: https://apify.com/mambalabs/funding-press-signal-scanner
+- Google Trends Scraper with Seasonality and Breakouts: https://apify.com/mambalabs/google-trends-scraper
+- GTM Hiring Signal Scraper: Role Mix and Velocity: https://apify.com/mambalabs/gtm-hiring-signal-scraper
+- Integration and Marketplace Presence Mapper, with Rollup: https://apify.com/mambalabs/integration-marketplace-presence-mapper
+- Job Board Keyword Signal Scanner: https://apify.com/mambalabs/job-board-keyword-signal-scanner
+- LinkedIn Post Tracker with Topic Tags and Posting Cadence: https://apify.com/mambalabs/linkedin-post-engager-capture
+- News Site Article Archive by Date Range, Years Back: https://apify.com/mambalabs/news-site-article-archive
+- Newsletter Sponsor Tracker: https://apify.com/mambalabs/newsletter-sponsor-tracker
+- Private Company Funding History: SEC Form D and Form C: https://apify.com/mambalabs/private-company-funding-history
+- US and UK Contract Award Winners with Every Awarding Body: https://apify.com/mambalabs/public-award-monitor
+- Reporting Window Finder with Outreach Action: https://apify.com/mambalabs/public-company-reporting-window-finder
+- Publishing Frequency Tracker: Blog Cadence and Trend: https://apify.com/mambalabs/blog-publishing-frequency
+- Workplace Program Detector: ERG, DEI, Wellbeing, Leave: https://apify.com/mambalabs/workplace-program-detector
 
 ## Setup
 
 1. Install the plugin.
-2. When Claude connects, sign in at mcp.mambabuilt.com and paste your Apify API token (https://console.apify.com/account/integrations). A free Apify account works.
-3. Ask Claude to use the tools.
+2. When Claude connects, your browser opens apify.com. Sign in to your Apify account and approve access. A free Apify account works.
+3. Ask Claude to use one of the Company Signals tools.
 
 ## Data it sends
 
-Data handling: each tool runs a Mamba Labs Actor on Apify in your own Apify account. You sign in once through OAuth at mcp.mambabuilt.com by pasting your Apify API token (a free Apify account works). The connector sends your tool inputs (for example a company domain or a search term) to mcp.mambabuilt.com, which starts the run on Apify with your token and returns the results. It reads public web data only and writes nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price; the connector itself is free. Privacy policy: https://mambabuilt.com/privacy
+Sign in happens on apify.com through Apify's own OAuth; this plugin never asks for or handles an API key. Tool inputs (for example a company domain or a search term) go to Apify, which runs the Actor in your Apify account and returns the results. The Actors read public data only and write nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price. Privacy policy: https://mambabuilt.com/privacy
 
 ## Links
 
-- Docs: https://mcp.mambabuilt.com/docs/company-signals
+- Mamba Labs on Apify: https://apify.com/mambalabs
+- Apify MCP server docs: https://docs.apify.com/platform/integrations/mcp
 - Support: https://mambabuilt.com/contact
 - Privacy: https://mambabuilt.com/privacy
-- Terms: https://mambabuilt.com/terms
 - Source of this bundle: https://github.com/mambalabsdev/claude-plugins/tree/main/plugins/categories/company-signals
 
 ## License

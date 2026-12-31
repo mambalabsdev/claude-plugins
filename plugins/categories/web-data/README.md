@@ -1,27 +1,42 @@
 # Mamba Labs Web Data
 
-Crawl, extract, transcribe, screenshot, and audit web pages, files, search results, and developer platforms. Hosted MCP connector; runs bill to your own Apify account.
+Crawl, extract, transcribe, screenshot, and audit web pages, files, search results, and developer platforms.
 
 ## What it does
 
-This plugin connects Claude to the hosted Mamba Labs MCP connector at https://mcp.mambabuilt.com/c/web-data/mcp. Nothing runs on your computer.
+This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 14 Mamba Labs Actors. Nothing runs on your computer.
+
+- Business PDF Field Extractor: Invoices, POs, and Contracts: https://apify.com/mambalabs/business-pdf-field-extractor
+- GDPR Cookie Consent Checker: Trackers Before and After Reject: https://apify.com/mambalabs/cookie-consent-audit
+- Google Patents Search with Expiry and Owner Grouping: https://apify.com/mambalabs/google-patents-search
+- Image and PDF OCR: https://apify.com/mambalabs/image-pdf-ocr
+- npm and PyPI Package Adoption and Vulnerability Check: https://apify.com/mambalabs/npm-pypi-package-adoption
+- Page Finder and Extractor: https://apify.com/mambalabs/page-finder-extractor
+- Semrush Domain Metrics with 3 Month Trends and Competitor Gap: https://apify.com/mambalabs/semrush-domain-metrics
+- Site Crawler for Links, Tables, and SEO Basics: https://apify.com/mambalabs/site-crawler-links-tables
+- Tatoeba Sentences and Audio with Learner Length Bands: https://apify.com/mambalabs/tatoeba-sentences
+- Tennis Match Data with Set and Game Stats: https://apify.com/mambalabs/tennis-match-data
+- Wayback Machine Snapshots with Change Size: https://apify.com/mambalabs/wayback-machine-snapshots
+- Website Accessibility Checker, WCAG 2.2 AA, Fix List: https://apify.com/mambalabs/wcag-accessibility-audit
+- Website Screenshot Capture with Cookie Banner Dismiss: https://apify.com/mambalabs/website-screenshot-capture
+- YouTube Keyword Suggestions, Cross Checked on Google: https://apify.com/mambalabs/youtube-keyword-suggestions
 
 ## Setup
 
 1. Install the plugin.
-2. When Claude connects, sign in at mcp.mambabuilt.com and paste your Apify API token (https://console.apify.com/account/integrations). A free Apify account works.
-3. Ask Claude to use the tools.
+2. When Claude connects, your browser opens apify.com. Sign in to your Apify account and approve access. A free Apify account works.
+3. Ask Claude to use one of the Web Data tools.
 
 ## Data it sends
 
-Data handling: each tool runs a Mamba Labs Actor on Apify in your own Apify account. You sign in once through OAuth at mcp.mambabuilt.com by pasting your Apify API token (a free Apify account works). The connector sends your tool inputs (for example a company domain or a search term) to mcp.mambabuilt.com, which starts the run on Apify with your token and returns the results. It reads public web data only and writes nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price; the connector itself is free. Privacy policy: https://mambabuilt.com/privacy
+Sign in happens on apify.com through Apify's own OAuth; this plugin never asks for or handles an API key. Tool inputs (for example a company domain or a search term) go to Apify, which runs the Actor in your Apify account and returns the results. The Actors read public data only and write nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price. Privacy policy: https://mambabuilt.com/privacy
 
 ## Links
 
-- Docs: https://mcp.mambabuilt.com/docs/web-data
+- Mamba Labs on Apify: https://apify.com/mambalabs
+- Apify MCP server docs: https://docs.apify.com/platform/integrations/mcp
 - Support: https://mambabuilt.com/contact
 - Privacy: https://mambabuilt.com/privacy
-- Terms: https://mambabuilt.com/terms
 - Source of this bundle: https://github.com/mambalabsdev/claude-plugins/tree/main/plugins/categories/web-data
 
 ## License

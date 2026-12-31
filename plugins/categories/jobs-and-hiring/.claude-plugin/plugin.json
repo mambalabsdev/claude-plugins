@@ -1,29 +1,28 @@
 {
   "name": "mamba-labs-jobs-and-hiring",
   "displayName": "Mamba Labs Jobs and Hiring",
-  "version": "1.0.0",
-  "description": "Read job postings from job boards and company career pages, and check whether a posting is still live. Hosted MCP connector; runs bill to your own Apify account.",
+  "version": "1.1.0",
+  "description": "Read job postings from job boards and company career pages, and check whether a posting is still live. Runs 9 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
     "url": "https://mambabuilt.com"
   },
-  "homepage": "https://mcp.mambabuilt.com/docs/jobs-and-hiring",
+  "homepage": "https://apify.com/mambalabs",
   "repository": "https://github.com/mambalabsdev/claude-plugins",
   "license": "MIT",
   "keywords": [
     "mcp",
     "remote",
     "apify",
-    "gtm",
     "jobs-and-hiring"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
-    "mamba-labs-jobs-and-hiring": {
+    "apify-jobs-and-hiring": {
       "type": "http",
-      "url": "https://mcp.mambabuilt.com/c/jobs-and-hiring/mcp"
+      "url": "https://mcp.apify.com/?tools=mambalabs/cutshort-jobs-scraper,mambalabs/foundit-jobs-search,mambalabs/hn-who-is-hiring-jobs,mambalabs/internshala-jobs-internships,mambalabs/job-posting-liveness-checker,mambalabs/remote-job-boards-feed,mambalabs/stepstone-jobs,mambalabs/xing-jobs-scraper,mambalabs/yc-startup-jobs"
     }
   }
 }

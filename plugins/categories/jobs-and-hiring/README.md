@@ -1,27 +1,37 @@
 # Mamba Labs Jobs and Hiring
 
-Read job postings from job boards and company career pages, and check whether a posting is still live. Hosted MCP connector; runs bill to your own Apify account.
+Read job postings from job boards and company career pages, and check whether a posting is still live.
 
 ## What it does
 
-This plugin connects Claude to the hosted Mamba Labs MCP connector at https://mcp.mambabuilt.com/c/jobs-and-hiring/mcp. Nothing runs on your computer.
+This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 9 Mamba Labs Actors. Nothing runs on your computer.
+
+- Cutshort Jobs Scraper with Company Hiring Volume: https://apify.com/mambalabs/cutshort-jobs-scraper
+- Foundit Jobs Search with Applicants per Day: https://apify.com/mambalabs/foundit-jobs-search
+- Hacker News Who Is Hiring Jobs with Apply ATS: https://apify.com/mambalabs/hn-who-is-hiring-jobs
+- Internshala Jobs and Internships with Monthly Pay in INR: https://apify.com/mambalabs/internshala-jobs-internships
+- Job Posting Liveness Checker: Live, Closed, or Stale: https://apify.com/mambalabs/job-posting-liveness-checker
+- Remote Job Boards Feed with Who Can Apply Filters: https://apify.com/mambalabs/remote-job-boards-feed
+- StepStone Jobs with Days Online and Yearly Salary: https://apify.com/mambalabs/stepstone-jobs
+- XING Jobs Scraper with New Job Tracking: https://apify.com/mambalabs/xing-jobs-scraper
+- Y Combinator Startup Jobs with Founder LinkedIn URLs: https://apify.com/mambalabs/yc-startup-jobs
 
 ## Setup
 
 1. Install the plugin.
-2. When Claude connects, sign in at mcp.mambabuilt.com and paste your Apify API token (https://console.apify.com/account/integrations). A free Apify account works.
-3. Ask Claude to use the tools.
+2. When Claude connects, your browser opens apify.com. Sign in to your Apify account and approve access. A free Apify account works.
+3. Ask Claude to use one of the Jobs and Hiring tools.
 
 ## Data it sends
 
-Data handling: each tool runs a Mamba Labs Actor on Apify in your own Apify account. You sign in once through OAuth at mcp.mambabuilt.com by pasting your Apify API token (a free Apify account works). The connector sends your tool inputs (for example a company domain or a search term) to mcp.mambabuilt.com, which starts the run on Apify with your token and returns the results. It reads public web data only and writes nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price; the connector itself is free. Privacy policy: https://mambabuilt.com/privacy
+Sign in happens on apify.com through Apify's own OAuth; this plugin never asks for or handles an API key. Tool inputs (for example a company domain or a search term) go to Apify, which runs the Actor in your Apify account and returns the results. The Actors read public data only and write nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price. Privacy policy: https://mambabuilt.com/privacy
 
 ## Links
 
-- Docs: https://mcp.mambabuilt.com/docs/jobs-and-hiring
+- Mamba Labs on Apify: https://apify.com/mambalabs
+- Apify MCP server docs: https://docs.apify.com/platform/integrations/mcp
 - Support: https://mambabuilt.com/contact
 - Privacy: https://mambabuilt.com/privacy
-- Terms: https://mambabuilt.com/terms
 - Source of this bundle: https://github.com/mambalabsdev/claude-plugins/tree/main/plugins/categories/jobs-and-hiring
 
 ## License

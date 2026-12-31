@@ -1,27 +1,44 @@
 # Mamba Labs Lead Lists
 
-Build lists of companies and businesses from maps, directories, portfolios, marketplaces, and registries. Hosted MCP connector; runs bill to your own Apify account.
+Build lists of companies and businesses from maps, directories, portfolios, marketplaces, and registries.
 
 ## What it does
 
-This plugin connects Claude to the hosted Mamba Labs MCP connector at https://mcp.mambabuilt.com/c/lead-lists/mcp. Nothing runs on your computer.
+This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 16 Mamba Labs Actors. Nothing runs on your computer.
+
+- BBB Business Search with Quote Requests and Distance: https://apify.com/mambalabs/bbb-business-search
+- Company Discovery List Builder: Hiring Tier and Job Share: https://apify.com/mambalabs/company-discovery-list-builder
+- Contractor License Search with Expiry Flag, CA, TX, WA, OR, LA: https://apify.com/mambalabs/contractor-license-lookup
+- Ecommerce Store Discovery with Theme and Review App: https://apify.com/mambalabs/ecommerce-store-discovery
+- European Suppliers by Product: EU Contract Winners: https://apify.com/mambalabs/europages-suppliers
+- Eventbrite Events Scraper with Days to Event and Weekend Flag: https://apify.com/mambalabs/eventbrite-events-scraper
+- Expert Witness Finder, US and Australia, Ranked by Contact: https://apify.com/mambalabs/expert-witness-directory
+- Google Maps Places Scraper with Website Check: https://apify.com/mambalabs/google-maps-places-scraper
+- Houzz Professionals Directory with Website Email Check: https://apify.com/mambalabs/houzz-professionals
+- HubSpot and Salesforce Partner Directory with Website Check: https://apify.com/mambalabs/hubspot-salesforce-partner-directory
+- Local Business Lead Builder with Chain and Franchise Flag: https://apify.com/mambalabs/local-business-lead-builder
+- Lookalike Companies from Seed Domains, With Match Reasons: https://apify.com/mambalabs/lookalike-company-finder
+- Luma Events Scraper with Host Company Domains: https://apify.com/mambalabs/luma-events-scraper
+- Manufacturer and Supplier Finder: https://apify.com/mambalabs/manufacturer-supplier-finder
+- Partner and Member Directory Extractor, New Listings Tracked: https://apify.com/mambalabs/partner-member-directory-extractor
+- US Building Permits with Trade Tags: https://apify.com/mambalabs/us-building-permits
 
 ## Setup
 
 1. Install the plugin.
-2. When Claude connects, sign in at mcp.mambabuilt.com and paste your Apify API token (https://console.apify.com/account/integrations). A free Apify account works.
-3. Ask Claude to use the tools.
+2. When Claude connects, your browser opens apify.com. Sign in to your Apify account and approve access. A free Apify account works.
+3. Ask Claude to use one of the Lead Lists tools.
 
 ## Data it sends
 
-Data handling: each tool runs a Mamba Labs Actor on Apify in your own Apify account. You sign in once through OAuth at mcp.mambabuilt.com by pasting your Apify API token (a free Apify account works). The connector sends your tool inputs (for example a company domain or a search term) to mcp.mambabuilt.com, which starts the run on Apify with your token and returns the results. It reads public web data only and writes nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price; the connector itself is free. Privacy policy: https://mambabuilt.com/privacy
+Sign in happens on apify.com through Apify's own OAuth; this plugin never asks for or handles an API key. Tool inputs (for example a company domain or a search term) go to Apify, which runs the Actor in your Apify account and returns the results. The Actors read public data only and write nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price. Privacy policy: https://mambabuilt.com/privacy
 
 ## Links
 
-- Docs: https://mcp.mambabuilt.com/docs/lead-lists
+- Mamba Labs on Apify: https://apify.com/mambalabs
+- Apify MCP server docs: https://docs.apify.com/platform/integrations/mcp
 - Support: https://mambabuilt.com/contact
 - Privacy: https://mambabuilt.com/privacy
-- Terms: https://mambabuilt.com/terms
 - Source of this bundle: https://github.com/mambalabsdev/claude-plugins/tree/main/plugins/categories/lead-lists
 
 ## License

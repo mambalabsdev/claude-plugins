@@ -1,29 +1,28 @@
 {
   "name": "mamba-labs-web-data",
   "displayName": "Mamba Labs Web Data",
-  "version": "1.0.0",
-  "description": "Crawl, extract, transcribe, screenshot, and audit web pages, files, search results, and developer platforms. Hosted MCP connector; runs bill to your own Apify account.",
+  "version": "1.1.0",
+  "description": "Crawl, extract, transcribe, screenshot, and audit web pages, files, search results, and developer platforms. Runs 14 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
     "url": "https://mambabuilt.com"
   },
-  "homepage": "https://mcp.mambabuilt.com/docs/web-data",
+  "homepage": "https://apify.com/mambalabs",
   "repository": "https://github.com/mambalabsdev/claude-plugins",
   "license": "MIT",
   "keywords": [
     "mcp",
     "remote",
     "apify",
-    "gtm",
     "web-data"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
-    "mamba-labs-web-data": {
+    "apify-web-data": {
       "type": "http",
-      "url": "https://mcp.mambabuilt.com/c/web-data/mcp"
+      "url": "https://mcp.apify.com/?tools=mambalabs/business-pdf-field-extractor,mambalabs/cookie-consent-audit,mambalabs/google-patents-search,mambalabs/image-pdf-ocr,mambalabs/npm-pypi-package-adoption,mambalabs/page-finder-extractor,mambalabs/semrush-domain-metrics,mambalabs/site-crawler-links-tables,mambalabs/tatoeba-sentences,mambalabs/tennis-match-data,mambalabs/wayback-machine-snapshots,mambalabs/wcag-accessibility-audit,mambalabs/website-screenshot-capture,mambalabs/youtube-keyword-suggestions"
     }
   }
 }

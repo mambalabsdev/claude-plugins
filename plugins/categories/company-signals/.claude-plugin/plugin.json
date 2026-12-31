@@ -1,29 +1,28 @@
 {
   "name": "mamba-labs-company-signals",
   "displayName": "Mamba Labs Company Signals",
-  "version": "1.0.0",
-  "description": "Buying signals about target accounts: hiring, funding, tech stack, ads, news, launches, and change events read from public sources. Hosted MCP connector; runs bill to your own Apify account.",
+  "version": "1.1.0",
+  "description": "Buying signals about target accounts: hiring, funding, tech stack, ads, news, launches, and change events read from public sources. Runs 16 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
     "url": "https://mambabuilt.com"
   },
-  "homepage": "https://mcp.mambabuilt.com/docs/company-signals",
+  "homepage": "https://apify.com/mambalabs",
   "repository": "https://github.com/mambalabsdev/claude-plugins",
   "license": "MIT",
   "keywords": [
     "mcp",
     "remote",
     "apify",
-    "gtm",
     "company-signals"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
-    "mamba-labs-company-signals": {
+    "apify-company-signals": {
       "type": "http",
-      "url": "https://mcp.mambabuilt.com/c/company-signals/mcp"
+      "url": "https://mcp.apify.com/?tools=mambalabs/ai-tooling-detector,mambalabs/company-change-event-feed,mambalabs/event-presence-index,mambalabs/funding-press-signal-scanner,mambalabs/google-trends-scraper,mambalabs/gtm-hiring-signal-scraper,mambalabs/integration-marketplace-presence-mapper,mambalabs/job-board-keyword-signal-scanner,mambalabs/linkedin-post-engager-capture,mambalabs/news-site-article-archive,mambalabs/newsletter-sponsor-tracker,mambalabs/private-company-funding-history,mambalabs/public-award-monitor,mambalabs/public-company-reporting-window-finder,mambalabs/blog-publishing-frequency,mambalabs/workplace-program-detector"
     }
   }
 }

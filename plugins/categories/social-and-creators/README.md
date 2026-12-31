@@ -1,27 +1,45 @@
 # Mamba Labs Social and Creators
 
-Posts, comments, videos, and profiles from social platforms, plus creator discovery and creator changes. Hosted MCP connector; runs bill to your own Apify account.
+Posts, comments, videos, and profiles from social platforms, plus creator discovery and creator changes.
 
 ## What it does
 
-This plugin connects Claude to the hosted Mamba Labs MCP connector at https://mcp.mambabuilt.com/c/social-and-creators/mcp. Nothing runs on your computer.
+This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 17 Mamba Labs Actors. Nothing runs on your computer.
+
+- Influencer Search: TikTok, Instagram, YouTube and 4 More: https://apify.com/mambalabs/creator-finder
+- Dailymotion Video Search with Views per Day and Like Rate: https://apify.com/mambalabs/dailymotion-video-search
+- Discord Server Directory with Activity Ratio and Server Age: https://apify.com/mambalabs/discord-server-directory
+- Facebook Posts Scraper, Engagement and Hashtags: https://apify.com/mambalabs/facebook-posts-scraper
+- Facebook Reels Scraper with Engagement Rate: https://apify.com/mambalabs/facebook-reels-scraper
+- Kick Channels, Streams, and Clips: https://apify.com/mambalabs/kick-channels-streams
+- Likee Creator Profiles and Videos, With Engagement Rates: https://apify.com/mambalabs/likee-creators-videos
+- Medium Articles Scraper with Claps per Day: https://apify.com/mambalabs/medium-articles-scraper
+- Naver Blog Search with Brand Mention Counts: https://apify.com/mambalabs/naver-blog-search
+- Substack Scraper: Newsletters, Posts, and Publishing Cadence: https://apify.com/mambalabs/substack-scraper
+- Telegram Channel Messages and Keyword Alerts: https://apify.com/mambalabs/telegram-channel-messages
+- Threads Profile and Posts with Engagement Rate: https://apify.com/mambalabs/threads-profile-posts
+- TikTok Video Stats with Engagement Rate: https://apify.com/mambalabs/tiktok-video-stats
+- YouTube Channel Email Finder: https://apify.com/mambalabs/youtube-channel-email-finder
+- YouTube Channel from Company Domain with Upload Cadence: https://apify.com/mambalabs/youtube-channel-transcript-extractor
+- YouTube Shorts Scraper with Views per Day and Outlier Flags: https://apify.com/mambalabs/youtube-shorts-scraper
+- YouTube Channel and Video List Scraper with Views per Day: https://apify.com/mambalabs/youtube-video-channel-scraper
 
 ## Setup
 
 1. Install the plugin.
-2. When Claude connects, sign in at mcp.mambabuilt.com and paste your Apify API token (https://console.apify.com/account/integrations). A free Apify account works.
-3. Ask Claude to use the tools.
+2. When Claude connects, your browser opens apify.com. Sign in to your Apify account and approve access. A free Apify account works.
+3. Ask Claude to use one of the Social and Creators tools.
 
 ## Data it sends
 
-Data handling: each tool runs a Mamba Labs Actor on Apify in your own Apify account. You sign in once through OAuth at mcp.mambabuilt.com by pasting your Apify API token (a free Apify account works). The connector sends your tool inputs (for example a company domain or a search term) to mcp.mambabuilt.com, which starts the run on Apify with your token and returns the results. It reads public web data only and writes nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price; the connector itself is free. Privacy policy: https://mambabuilt.com/privacy
+Sign in happens on apify.com through Apify's own OAuth; this plugin never asks for or handles an API key. Tool inputs (for example a company domain or a search term) go to Apify, which runs the Actor in your Apify account and returns the results. The Actors read public data only and write nothing to your other accounts. Runs bill to your Apify account at each Actor's listed price. Privacy policy: https://mambabuilt.com/privacy
 
 ## Links
 
-- Docs: https://mcp.mambabuilt.com/docs/social-and-creators
+- Mamba Labs on Apify: https://apify.com/mambalabs
+- Apify MCP server docs: https://docs.apify.com/platform/integrations/mcp
 - Support: https://mambabuilt.com/contact
 - Privacy: https://mambabuilt.com/privacy
-- Terms: https://mambabuilt.com/terms
 - Source of this bundle: https://github.com/mambalabsdev/claude-plugins/tree/main/plugins/categories/social-and-creators
 
 ## License
