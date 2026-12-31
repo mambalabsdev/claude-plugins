@@ -1,7 +1,7 @@
 {
   "name": "mamba-labs-company-signals",
   "displayName": "Mamba Labs Company Signals",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Buying signals about target accounts: hiring, funding, tech stack, ads, news, launches, and change events read from public sources. Runs 16 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",

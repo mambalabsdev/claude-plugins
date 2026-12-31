@@ -1,8 +1,8 @@
 {
   "name": "mamba-labs-social-and-creators",
   "displayName": "Mamba Labs Social and Creators",
-  "version": "1.1.0",
-  "description": "Posts, comments, videos, and profiles from social platforms, plus creator discovery and creator changes. Runs 17 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
+  "version": "1.1.1",
+  "description": "Posts, comments, videos, and profiles from social platforms, plus creator discovery and creator changes. Runs 14 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
@@ -22,7 +22,7 @@
   "mcpServers": {
     "apify-social-and-creators": {
       "type": "http",
-      "url": "https://mcp.apify.com/?tools=mambalabs/creator-finder,mambalabs/dailymotion-video-search,mambalabs/discord-server-directory,mambalabs/facebook-posts-scraper,mambalabs/facebook-reels-scraper,mambalabs/kick-channels-streams,mambalabs/likee-creators-videos,mambalabs/medium-articles-scraper,mambalabs/naver-blog-search,mambalabs/substack-scraper,mambalabs/telegram-channel-messages,mambalabs/threads-profile-posts,mambalabs/tiktok-video-stats,mambalabs/youtube-channel-email-finder,mambalabs/youtube-channel-transcript-extractor,mambalabs/youtube-shorts-scraper,mambalabs/youtube-video-channel-scraper"
+      "url": "https://mcp.apify.com/?tools=mambalabs/creator-finder,mambalabs/dailymotion-video-search,mambalabs/discord-server-directory,mambalabs/facebook-posts-scraper,mambalabs/facebook-reels-scraper,mambalabs/kick-channels-streams,mambalabs/likee-creators-videos,mambalabs/medium-articles-scraper,mambalabs/naver-blog-search,mambalabs/substack-scraper,mambalabs/telegram-channel-messages,mambalabs/threads-profile-posts,mambalabs/tiktok-video-stats,mambalabs/youtube-channel-transcript-extractor"
     }
   }
 }

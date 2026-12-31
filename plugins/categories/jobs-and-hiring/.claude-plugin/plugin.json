@@ -1,7 +1,7 @@
 {
   "name": "mamba-labs-jobs-and-hiring",
   "displayName": "Mamba Labs Jobs and Hiring",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Read job postings from job boards and company career pages, and check whether a posting is still live. Runs 9 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",

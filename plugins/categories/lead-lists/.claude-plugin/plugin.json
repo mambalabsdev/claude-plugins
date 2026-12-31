@@ -1,7 +1,7 @@
 {
   "name": "mamba-labs-lead-lists",
   "displayName": "Mamba Labs Lead Lists",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Build lists of companies and businesses from maps, directories, portfolios, marketplaces, and registries. Runs 16 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",

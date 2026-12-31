@@ -1,7 +1,7 @@
 {
   "name": "mamba-labs-company-data",
   "displayName": "Mamba Labs Company Data",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Turn a company name or domain into firmographics, identity, registry records, filings, social presence, and domain facts. Runs 28 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
