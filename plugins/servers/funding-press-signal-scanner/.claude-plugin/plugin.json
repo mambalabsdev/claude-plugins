@@ -1,14 +1,14 @@
 {
   "name": "mamba-labs-funding-press-signal-scanner",
-  "displayName": "Mamba Labs Funding & Press Signal Scanner (C1)",
+  "displayName": "Mamba Labs Funding and Press Signal Scanner",
   "version": "1.0.0",
-  "description": "MCP server for the Mamba Labs Funding & Press Signal Scanner actor on Apify. Scan public news and press sources for a company's funding rounds, exec moves, product launches, and acquisitions by domain, returned as flat Clay-ready event JSON. Hosted MCP connector; runs bill to your own Apify account.",
+  "description": "Finds a company's funding rounds, executive moves, product launches, and acquisitions in public news and press. Runs the Mamba Labs Funding and Press Signal Scanner Actor through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
     "url": "https://mambabuilt.com"
   },
-  "homepage": "https://mambabuilt.com/servers/funding-press-signal-scanner",
+  "homepage": "https://apify.com/mambalabs/funding-press-signal-scanner",
   "repository": "https://github.com/mambalabsdev/claude-plugins",
   "license": "MIT",
   "keywords": [
@@ -20,9 +20,9 @@
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://mambabuilt.com/privacy",
   "mcpServers": {
-    "mamba-labs-funding-press-signal-scanner": {
+    "apify-funding-press-signal-scanner": {
       "type": "http",
-      "url": "https://mcp.mambabuilt.com/funding-press-signal-scanner/mcp"
+      "url": "https://mcp.apify.com/?tools=mambalabs/funding-press-signal-scanner"
     }
   }
 }
