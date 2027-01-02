@@ -1,8 +1,8 @@
 {
   "name": "mamba-labs-products-and-markets",
   "displayName": "Mamba Labs Products and Markets",
-  "version": "1.1.1",
-  "description": "Product listings, prices, stock, reviews, app store data, travel fares, and market data. Runs 8 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
+  "version": "1.2.0",
+  "description": "Research a market and the companies in it: find the stores that sell a product and the platform each runs on, find manufacturers and suppliers, and read SEC filings, insider trades, private funding, and reporting dates. Runs 17 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
@@ -22,7 +22,7 @@
   "mcpServers": {
     "apify-products-and-markets": {
       "type": "http",
-      "url": "https://mcp.apify.com/?tools=mambalabs/amazon-top-reviews-scraper,mambalabs/google-play-app-details,mambalabs/shopify-app-store-chrome-web-store-listings,mambalabs/streaming-subscription-prices-by-country,mambalabs/tcgplayer-card-prices,mambalabs/tiktok-shop-products,mambalabs/yahoo-finance-quotes-fundamentals,mambalabs/zillow-listing-details"
+      "url": "https://mcp.apify.com/?tools=mambalabs/amazon-top-reviews-scraper,mambalabs/ecommerce-platform-profiler,mambalabs/ecommerce-store-discovery,mambalabs/europages-suppliers,mambalabs/google-play-app-details,mambalabs/integration-marketplace-presence-mapper,mambalabs/lookalike-company-finder,mambalabs/manufacturer-supplier-finder,mambalabs/private-company-funding-history,mambalabs/public-company-reporting-window-finder,mambalabs/sec-edgar-filings-search,mambalabs/sec-form4-insider-trades,mambalabs/shopify-app-store-chrome-web-store-listings,mambalabs/streaming-subscription-prices-by-country,mambalabs/website-phrase-business-model-classifier,mambalabs/wikidata-company-facts,mambalabs/yahoo-finance-quotes-fundamentals"
     }
   }
 }

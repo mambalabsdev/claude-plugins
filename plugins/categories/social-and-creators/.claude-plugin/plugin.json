@@ -1,8 +1,8 @@
 {
   "name": "mamba-labs-social-and-creators",
-  "displayName": "Mamba Labs Social and Creators",
-  "version": "1.1.1",
-  "description": "Posts, comments, videos, and profiles from social platforms, plus creator discovery and creator changes. Runs 14 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
+  "displayName": "Mamba Labs Creator and Brand Research",
+  "version": "1.2.0",
+  "description": "Research creators and brands: find creators by niche and the agency that represents them, the newsletters a brand sponsors, a company's social accounts, logo, events, and publishing cadence, and the journalists who cover a topic. Runs 14 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
@@ -22,7 +22,7 @@
   "mcpServers": {
     "apify-social-and-creators": {
       "type": "http",
-      "url": "https://mcp.apify.com/?tools=mambalabs/creator-finder,mambalabs/dailymotion-video-search,mambalabs/discord-server-directory,mambalabs/facebook-posts-scraper,mambalabs/facebook-reels-scraper,mambalabs/kick-channels-streams,mambalabs/likee-creators-videos,mambalabs/medium-articles-scraper,mambalabs/naver-blog-search,mambalabs/substack-scraper,mambalabs/telegram-channel-messages,mambalabs/threads-profile-posts,mambalabs/tiktok-video-stats,mambalabs/youtube-channel-transcript-extractor"
+      "url": "https://mcp.apify.com/?tools=mambalabs/blog-publishing-frequency,mambalabs/bluesky-brand-presence-mapper,mambalabs/company-social-presence-mapper,mambalabs/creator-finder,mambalabs/dailymotion-video-search,mambalabs/event-presence-index,mambalabs/journalist-media-list-builder,mambalabs/newsletter-sponsor-tracker,mambalabs/substack-scraper,mambalabs/talent-agency-lookup,mambalabs/threads-profile-posts,mambalabs/tiktok-video-stats,mambalabs/website-logo-finder,mambalabs/youtube-channel-transcript-extractor"
     }
   }
 }

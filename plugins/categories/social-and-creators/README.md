@@ -1,31 +1,33 @@
-# Mamba Labs Social and Creators
+# Mamba Labs Creator and Brand Research
 
-Posts, comments, videos, and profiles from social platforms, plus creator discovery and creator changes.
+Research creators and brands: find creators by niche and the agency that represents them, the newsletters a brand sponsors, a company's social accounts, logo, events, and publishing cadence, and the journalists who cover a topic.
+
+Most tools read company websites, news sites, newsletter archives, or official APIs (the Bluesky AT Protocol API and the Dailymotion Data API), or combine several sources. Four tools read one platform's public pages: YouTube, Substack, Threads, and TikTok.
 
 ## What it does
 
 This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 14 Mamba Labs Actors. Nothing runs on your computer.
 
+- Publishing Frequency Tracker: Blog Cadence and Trend: https://apify.com/mambalabs/blog-publishing-frequency
+- Bluesky Brand Presence Mapper with Posting Activity: https://apify.com/mambalabs/bluesky-brand-presence-mapper
+- Company Social Presence Mapper, With Total Audience: https://apify.com/mambalabs/company-social-presence-mapper
 - Influencer Search: TikTok, Instagram, YouTube and 4 More: https://apify.com/mambalabs/creator-finder
 - Dailymotion Video Search with Views per Day and Like Rate: https://apify.com/mambalabs/dailymotion-video-search
-- Discord Server Directory with Activity Ratio and Server Age: https://apify.com/mambalabs/discord-server-directory
-- Facebook Posts Scraper, Engagement and Hashtags: https://apify.com/mambalabs/facebook-posts-scraper
-- Facebook Reels Scraper with Engagement Rate: https://apify.com/mambalabs/facebook-reels-scraper
-- Kick Channels, Streams, and Clips: https://apify.com/mambalabs/kick-channels-streams
-- Likee Creator Profiles and Videos, With Engagement Rates: https://apify.com/mambalabs/likee-creators-videos
-- Medium Articles Scraper with Claps per Day: https://apify.com/mambalabs/medium-articles-scraper
-- Naver Blog Search with Brand Mention Counts: https://apify.com/mambalabs/naver-blog-search
+- Event Presence Index: Conferences a Company Attends: https://apify.com/mambalabs/event-presence-index
+- Journalist and Media List Builder: Reporters by Recent Coverage: https://apify.com/mambalabs/journalist-media-list-builder
+- Newsletter Sponsor Tracker: https://apify.com/mambalabs/newsletter-sponsor-tracker
 - Substack Scraper: Newsletters, Posts, and Publishing Cadence: https://apify.com/mambalabs/substack-scraper
-- Telegram Channel Messages and Keyword Alerts: https://apify.com/mambalabs/telegram-channel-messages
+- Influencer Talent Agency Lookup with Representation Status: https://apify.com/mambalabs/talent-agency-lookup
 - Threads Profile and Posts with Engagement Rate: https://apify.com/mambalabs/threads-profile-posts
 - TikTok Video Stats with Engagement Rate: https://apify.com/mambalabs/tiktok-video-stats
+- Website Logo Finder, Dark Mode Logo and Brand Colors: https://apify.com/mambalabs/website-logo-finder
 - YouTube Channel from Company Domain with Upload Cadence: https://apify.com/mambalabs/youtube-channel-transcript-extractor
 
 ## Setup
 
 1. Install the plugin.
 2. When Claude connects, your browser opens apify.com. Sign in to your Apify account and approve access. A free Apify account works.
-3. Ask Claude to use one of the Social and Creators tools.
+3. Ask Claude to use one of the Creator and Brand Research tools.
 
 ## Data it sends
 

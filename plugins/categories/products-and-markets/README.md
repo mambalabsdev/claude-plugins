@@ -1,19 +1,30 @@
 # Mamba Labs Products and Markets
 
-Product listings, prices, stock, reviews, app store data, travel fares, and market data.
+Research a market and the companies in it: find the stores that sell a product and the platform each runs on, find manufacturers and suppliers, and read SEC filings, insider trades, private funding, and reporting dates.
+
+Most tools read company websites, government registries (SEC EDGAR and EU public contract awards), or open data (Wikidata), or combine several sources. Four tools read one platform's public pages: Yahoo Finance, Google Play, the Shopify App Store and Chrome Web Store, and Amazon reviews.
 
 ## What it does
 
-This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 8 Mamba Labs Actors. Nothing runs on your computer.
+This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 17 Mamba Labs Actors. Nothing runs on your computer.
 
 - Amazon Top Reviews with Topic Tags, 8 Marketplaces: https://apify.com/mambalabs/amazon-top-reviews-scraper
+- Ecommerce Platform Profiler: Payments, Apps, Catalog Signals: https://apify.com/mambalabs/ecommerce-platform-profiler
+- Ecommerce Store Discovery with Theme and Review App: https://apify.com/mambalabs/ecommerce-store-discovery
+- European Suppliers by Product: EU Contract Winners: https://apify.com/mambalabs/europages-suppliers
 - Google Play App Details with Change Tracking: https://apify.com/mambalabs/google-play-app-details
+- Integration and Marketplace Presence Mapper, with Rollup: https://apify.com/mambalabs/integration-marketplace-presence-mapper
+- Lookalike Companies from Seed Domains, With Match Reasons: https://apify.com/mambalabs/lookalike-company-finder
+- Manufacturer and Supplier Finder: https://apify.com/mambalabs/manufacturer-supplier-finder
+- Private Company Funding History: SEC Form D and Form C: https://apify.com/mambalabs/private-company-funding-history
+- Reporting Window Finder with Outreach Action: https://apify.com/mambalabs/public-company-reporting-window-finder
+- SEC EDGAR Filings Search with 8-K Item Labels: https://apify.com/mambalabs/sec-edgar-filings-search
+- SEC Form 4 Insider Trades with Percent of Holdings Traded: https://apify.com/mambalabs/sec-form4-insider-trades
 - Shopify App Store and Chrome Web Store Listings with Pricing: https://apify.com/mambalabs/shopify-app-store-chrome-web-store-listings
 - Streaming Subscription Prices by Country, in Local and USD: https://apify.com/mambalabs/streaming-subscription-prices-by-country
-- TCGplayer Card Prices: https://apify.com/mambalabs/tcgplayer-card-prices
-- TikTok Shop Products: https://apify.com/mambalabs/tiktok-shop-products
+- Website Phrase and Business Model Classifier: https://apify.com/mambalabs/website-phrase-business-model-classifier
+- Wikidata Company Facts: https://apify.com/mambalabs/wikidata-company-facts
 - Yahoo Finance Quotes and Fundamentals with 52 Week Position: https://apify.com/mambalabs/yahoo-finance-quotes-fundamentals
-- Zillow Listing Details, Price Cuts and Days on Market: https://apify.com/mambalabs/zillow-listing-details
 
 ## Setup
 
