@@ -1,8 +1,8 @@
 {
   "name": "mamba-labs-jobs-and-hiring",
-  "displayName": "Mamba Labs Jobs and Hiring",
-  "version": "1.1.1",
-  "description": "Read job postings from job boards and company career pages, and check whether a posting is still live. Runs 9 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
+  "displayName": "Mamba Labs Hiring Research",
+  "version": "1.2.0",
+  "description": "Research hiring at target companies: the roles a company has open on its own careers page and hiring system, how fast it is hiring, which companies hire for a role, whether a posting is still live, and which people programs it publishes. Runs 11 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
@@ -22,7 +22,7 @@
   "mcpServers": {
     "apify-jobs-and-hiring": {
       "type": "http",
-      "url": "https://mcp.apify.com/?tools=mambalabs/cutshort-jobs-scraper,mambalabs/foundit-jobs-search,mambalabs/hn-who-is-hiring-jobs,mambalabs/internshala-jobs-internships,mambalabs/job-posting-liveness-checker,mambalabs/remote-job-boards-feed,mambalabs/stepstone-jobs,mambalabs/xing-jobs-scraper,mambalabs/yc-startup-jobs"
+      "url": "https://mcp.apify.com/?tools=mambalabs/company-change-event-feed,mambalabs/company-discovery-list-builder,mambalabs/gtm-hiring-signal-scraper,mambalabs/hn-who-is-hiring-jobs,mambalabs/job-board-keyword-signal-scanner,mambalabs/job-posting-liveness-checker,mambalabs/page-finder-extractor,mambalabs/remote-job-boards-feed,mambalabs/stepstone-jobs,mambalabs/workplace-program-detector,mambalabs/yc-startup-jobs"
     }
   }
 }

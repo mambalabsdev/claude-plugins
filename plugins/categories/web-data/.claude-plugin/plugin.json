@@ -1,8 +1,8 @@
 {
   "name": "mamba-labs-web-data",
   "displayName": "Mamba Labs Web Data",
-  "version": "1.1.1",
-  "description": "Crawl, extract, transcribe, screenshot, and audit web pages, files, search results, and developer platforms. Runs 14 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
+  "version": "1.2.0",
+  "description": "Read and audit the pages, files, and domains you give it: pull fields and text from PDFs and images, find a company's key pages, audit accessibility and AI agent readiness, and look up archived page versions, patents, package adoption, and search demand. Runs 13 Mamba Labs Actors through the official Apify MCP server; you sign in with your Apify account and runs bill to it.",
   "author": {
     "name": "Mamba Labs",
     "email": "labs@mambamindsetgrowth.com",
@@ -22,7 +22,7 @@
   "mcpServers": {
     "apify-web-data": {
       "type": "http",
-      "url": "https://mcp.apify.com/?tools=mambalabs/business-pdf-field-extractor,mambalabs/cookie-consent-audit,mambalabs/google-patents-search,mambalabs/image-pdf-ocr,mambalabs/npm-pypi-package-adoption,mambalabs/page-finder-extractor,mambalabs/semrush-domain-metrics,mambalabs/site-crawler-links-tables,mambalabs/tatoeba-sentences,mambalabs/tennis-match-data,mambalabs/wayback-machine-snapshots,mambalabs/wcag-accessibility-audit,mambalabs/website-screenshot-capture,mambalabs/youtube-keyword-suggestions"
+      "url": "https://mcp.apify.com/?tools=mambalabs/agent-accessibility-auditor,mambalabs/business-pdf-field-extractor,mambalabs/google-patents-search,mambalabs/image-pdf-ocr,mambalabs/npm-pypi-package-adoption,mambalabs/page-finder-extractor,mambalabs/semrush-domain-metrics,mambalabs/tatoeba-sentences,mambalabs/tennis-match-data,mambalabs/wayback-machine-snapshots,mambalabs/wcag-accessibility-audit,mambalabs/website-logo-finder,mambalabs/youtube-keyword-suggestions"
     }
   }
 }

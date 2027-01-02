@@ -1,26 +1,30 @@
-# Mamba Labs Jobs and Hiring
+# Mamba Labs Hiring Research
 
-Read job postings from job boards and company career pages, and check whether a posting is still live.
+Research hiring at target companies: the roles a company has open on its own careers page and hiring system, how fast it is hiring, which companies hire for a role, whether a posting is still live, and which people programs it publishes.
+
+Most tools read company websites and the public job APIs of hiring systems (Greenhouse, Lever, Ashby, Workday, SmartRecruiters, and others), or combine several sources. Three tools read one job board: Hacker News Who Is Hiring, StepStone, and Y Combinator Work at a Startup.
 
 ## What it does
 
-This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 9 Mamba Labs Actors. Nothing runs on your computer.
+This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 11 Mamba Labs Actors. Nothing runs on your computer.
 
-- Cutshort Jobs Scraper with Company Hiring Volume: https://apify.com/mambalabs/cutshort-jobs-scraper
-- Foundit Jobs Search with Applicants per Day: https://apify.com/mambalabs/foundit-jobs-search
+- Company Change Event Feed with Top Change Digest: https://apify.com/mambalabs/company-change-event-feed
+- Company Discovery List Builder: Hiring Tier and Job Share: https://apify.com/mambalabs/company-discovery-list-builder
+- GTM Hiring Signal Scraper: Role Mix and Velocity: https://apify.com/mambalabs/gtm-hiring-signal-scraper
 - Hacker News Who Is Hiring Jobs with Apply ATS: https://apify.com/mambalabs/hn-who-is-hiring-jobs
-- Internshala Jobs and Internships with Monthly Pay in INR: https://apify.com/mambalabs/internshala-jobs-internships
+- Job Board Keyword Signal Scanner: https://apify.com/mambalabs/job-board-keyword-signal-scanner
 - Job Posting Liveness Checker: Live, Closed, or Stale: https://apify.com/mambalabs/job-posting-liveness-checker
+- Page Finder and Extractor: https://apify.com/mambalabs/page-finder-extractor
 - Remote Job Boards Feed with Who Can Apply Filters: https://apify.com/mambalabs/remote-job-boards-feed
 - StepStone Jobs with Days Online and Yearly Salary: https://apify.com/mambalabs/stepstone-jobs
-- XING Jobs Scraper with New Job Tracking: https://apify.com/mambalabs/xing-jobs-scraper
+- Workplace Program Detector: ERG, DEI, Wellbeing, Leave: https://apify.com/mambalabs/workplace-program-detector
 - Y Combinator Startup Jobs with Founder LinkedIn URLs: https://apify.com/mambalabs/yc-startup-jobs
 
 ## Setup
 
 1. Install the plugin.
 2. When Claude connects, your browser opens apify.com. Sign in to your Apify account and approve access. A free Apify account works.
-3. Ask Claude to use one of the Jobs and Hiring tools.
+3. Ask Claude to use one of the Hiring Research tools.
 
 ## Data it sends
 

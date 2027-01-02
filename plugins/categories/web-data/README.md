@@ -1,24 +1,25 @@
 # Mamba Labs Web Data
 
-Crawl, extract, transcribe, screenshot, and audit web pages, files, search results, and developer platforms.
+Read and audit the pages, files, and domains you give it: pull fields and text from PDFs and images, find a company's key pages, audit accessibility and AI agent readiness, and look up archived page versions, patents, package adoption, and search demand.
+
+Every tool only reads. It fetches the addresses, files, or domains you give it, or a public API, and never signs in, clicks, types, or sends a form on a site. Most tools read company websites, files you point to, or open APIs (npm, PyPI, Tatoeba, and the Internet Archive). Four tools read one platform's public pages: Google Patents, Semrush, YouTube search suggestions, and ESPN tennis results.
 
 ## What it does
 
-This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 14 Mamba Labs Actors. Nothing runs on your computer.
+This plugin connects Claude to the official Apify MCP server at https://mcp.apify.com, limited to 13 Mamba Labs Actors. Nothing runs on your computer.
 
+- Agent Accessibility Auditor, With the Top Fix per Site: https://apify.com/mambalabs/agent-accessibility-auditor
 - Business PDF Field Extractor: Invoices, POs, and Contracts: https://apify.com/mambalabs/business-pdf-field-extractor
-- GDPR Cookie Consent Checker: Trackers Before and After Reject: https://apify.com/mambalabs/cookie-consent-audit
 - Google Patents Search with Expiry and Owner Grouping: https://apify.com/mambalabs/google-patents-search
 - Image and PDF OCR: https://apify.com/mambalabs/image-pdf-ocr
 - npm and PyPI Package Adoption and Vulnerability Check: https://apify.com/mambalabs/npm-pypi-package-adoption
 - Page Finder and Extractor: https://apify.com/mambalabs/page-finder-extractor
 - Semrush Domain Metrics with 3 Month Trends and Competitor Gap: https://apify.com/mambalabs/semrush-domain-metrics
-- Site Crawler for Links, Tables, and SEO Basics: https://apify.com/mambalabs/site-crawler-links-tables
 - Tatoeba Sentences and Audio with Learner Length Bands: https://apify.com/mambalabs/tatoeba-sentences
 - Tennis Match Data with Set and Game Stats: https://apify.com/mambalabs/tennis-match-data
 - Wayback Machine Snapshots with Change Size: https://apify.com/mambalabs/wayback-machine-snapshots
 - Website Accessibility Checker, WCAG 2.2 AA, Fix List: https://apify.com/mambalabs/wcag-accessibility-audit
-- Website Screenshot Capture with Cookie Banner Dismiss: https://apify.com/mambalabs/website-screenshot-capture
+- Website Logo Finder, Dark Mode Logo and Brand Colors: https://apify.com/mambalabs/website-logo-finder
 - YouTube Keyword Suggestions, Cross Checked on Google: https://apify.com/mambalabs/youtube-keyword-suggestions
 
 ## Setup
